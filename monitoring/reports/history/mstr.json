@@ -2,6 +2,54 @@
   "slug": "mstr",
   "entries": [
     {
+      "generated_at": "2026-11-30T20:21:04.603356+00:00",
+      "lookback_days": 8,
+      "overall_verdict": "negative",
+      "email_summary": "Strategy bought 1,195 BTC but spent 3x more buying back STRC as MSCI index removal and sub-1.0x mNAV hit the stock.",
+      "bottom_line": "Strategy resumed larger BTC accumulation (1,195 BTC, its biggest weekly buy since September) but preferred-stock buybacks continue to dominate capital allocation over BTC purchases, and today's MSCI index exit plus a sub-1.0x mNAV keep near-term technical and sentiment pressure elevated. Financing mix (mostly cash, modest ATM dilution) is reasonably BTC-per-share friendly this week, but the broader trend of prioritizing preferred defense over accumulation remains unchanged.",
+      "snapshot": {
+        "holdings": "852,500 BTC (aggregate purchase price $64.30B, avg cost $75,424/BTC)",
+        "share_price": 79.03,
+        "mnav": 0.95,
+        "as_of": "2026-11-30"
+      },
+      "source_conflicts": [
+        "mNAV readings diverge sharply across sources: TradingView cites ~0.95x basic pre-market on Nov 30, a separate tracker cites 0.69x basic / 0.97x enterprise as of Nov 23, while a company dashboard snapshot from August showed 1.06x — methodologies and dates are not consistent, so treat any single mNAV figure with caution."
+      ],
+      "updates": [
+        {
+          "date": "2026-11-30",
+          "headline": "Strategy buys 1,195 BTC, largest weekly buy since Sept",
+          "what_happened": "Strategy's Nov 30 8-K disclosed the purchase of 1,195 BTC between Nov 23-29 for $71.5 million (avg $59,842/coin), lifting total holdings to 852,500 BTC at an aggregate cost of $64.30 billion ($75,424/coin average). The buy was funded mostly by cash ($48.7M) with the remainder ($22.8M) from selling 254,144 MSTR shares via the ATM, while the company simultaneously spent $227.1 million repurchasing 2,316,243 STRC preferred shares.",
+          "assessment": "neutral",
+          "thesis_fit": "BTC per diluted share likely rose modestly since the buy was majority cash-funded with only minor ATM dilution, but the 3x-larger STRC buyback versus BTC spend continues the multi-week pattern of prioritizing preferred-stock support over accumulation.",
+          "severity": "digest",
+          "confidence": "primary source",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm"
+        },
+        {
+          "date": "2026-11-30",
+          "headline": "MSCI removes MSTR from indexes, forced selling begins",
+          "what_happened": "MSCI's previously announced deletion of Strategy from its USA and World indexes took effect at today's close, with analysts estimating roughly 13 million MSTR shares (worth $1-1.6 billion) held by passive index funds would need to be sold. The stock traded lower into the close amid the technical selling pressure layered on top of an ongoing crypto selloff.",
+          "assessment": "negative",
+          "thesis_fit": "Loss of index inclusion removes a structural source of passive buying and adds near-term technical selling pressure independent of BTC fundamentals, weighing on the mNAV multiple.",
+          "severity": "alert",
+          "confidence": "secondary only",
+          "source_url": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662"
+        },
+        {
+          "date": "2026-11-23",
+          "headline": "Monness Crespi cuts MSTR target to $59, keeps Sell",
+          "what_happened": "Monness Crespi Hardt analyst Gus Gala lowered his price target on MSTR to $59 from $65 while maintaining a Sell rating, citing bitcoin premium concerns; the firm had downgraded the stock from Neutral to Sell on Nov. 18 on dilution-risk concerns.",
+          "assessment": "negative",
+          "thesis_fit": "A sell-side analyst explicitly flags that equity dilution to fund preferred buybacks/dividends, rather than BTC accumulation, is eroding the premium investors assign to Strategy's BTC-per-share growth story.",
+          "severity": "digest",
+          "confidence": "secondary only",
+          "source_url": "https://www.gurufocus.com/news/9230399/msci-to-drop-strategy-mstr-from-indexes-analyst-sees-forced-selling"
+        }
+      ]
+    },
+    {
       "generated_at": "2026-11-23T19:20:44.474979+00:00",
       "lookback_days": 8,
       "overall_verdict": "negative",

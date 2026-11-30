@@ -2,6 +2,42 @@
   "slug": "bitmine",
   "entries": [
     {
+      "generated_at": "2026-11-30T20:21:04.603394+00:00",
+      "lookback_days": 8,
+      "overall_verdict": "neutral",
+      "email_summary": "BitMine's weekly 8-K shows ETH treasury growing to 6.09M tokens but cash reserves keep thinning and staked ETH count stays frozen.",
+      "bottom_line": "BitMine continued its unbroken weekly ETH buying streak and pushed holdings to 6.09 million tokens, but shrinking cash reserves and a staked-ETH count that has not moved in five weeks keep raising questions about financing runway and staking execution. Tom Lee's new AI/encryption commentary is narrative color rather than a concrete treasury-policy catalyst.",
+      "snapshot": {
+        "holdings": "6,093,204 ETH (~4.98% of ETH supply), 216 BTC, plus Beast Industries/Eightco/other 'moonshot' stakes; total crypto+cash+moonshots ~$10.9B as of Nov 29, 2026",
+        "share_price": 13.88,
+        "mnav": 0.8,
+        "as_of": "2026-11-30"
+      },
+      "source_conflicts": [],
+      "updates": [
+        {
+          "date": "2026-11-30",
+          "headline": "BitMine's weekly 8-K: ETH holdings reach 6.09M tokens",
+          "what_happened": "BitMine's Nov 30 8-K disclosed it bought 7,640 more ETH in the week to Nov 29, lifting its treasury to 6,093,204 ETH (4.98% of supply) valued using a Coinbase reference price of $1,670. Total crypto, cash and 'moonshot' holdings fell to $10.9 billion from $11.1 billion a week earlier as the ETH price dropped, and cash & marketable securities declined further to $374 million, continuing a ten-week downtrend from $714 million in September. Staked ETH remained unchanged at 5,227,037 tokens for the fifth straight week even as total holdings grew, projected to generate roughly $263 million in annualized staking revenue at current scale, down from $285 million two weeks earlier.",
+          "assessment": "neutral",
+          "thesis_fit": "Continued weekly ETH accumulation supports the treasury-growth thesis, but a stagnant staked-ETH count alongside shrinking cash reserves reinforces concerns about financing runway and staking execution pace.",
+          "severity": "digest",
+          "confidence": "primary source",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/0001829311/000149315226054588/ex99-1.htm"
+        },
+        {
+          "date": "2026-11-30",
+          "headline": "Tom Lee ties ETH buying to AI encryption-crack fears",
+          "what_happened": "In the same release, Chairman Tom Lee linked the week's ETH purchase to growing concern that advances in agentic AI could threaten standard encryption (citing chatter that 2048-bit RSA may have been compromised), arguing this will push institutions toward blockchain-based settlement. The commentary accompanied the routine weekly holdings disclosure rather than any new financing or treasury-policy action.",
+          "assessment": "neutral",
+          "thesis_fit": "Narrative-driven commentary with no concrete treasury-policy or financing implication; watch for whether it is followed by actual institutional MAVAN adoption rather than remaining promotional framing.",
+          "severity": "digest",
+          "confidence": "primary source",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/0001829311/000149315226054588/ex99-1.htm"
+        }
+      ]
+    },
+    {
       "generated_at": "2026-11-23T19:20:44.475018+00:00",
       "lookback_days": 8,
       "overall_verdict": "neutral",

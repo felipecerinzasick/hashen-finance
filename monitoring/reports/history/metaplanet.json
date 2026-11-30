@@ -2,6 +2,45 @@
   "slug": "metaplanet",
   "entries": [
     {
+      "generated_at": "2026-11-30T20:21:04.603382+00:00",
+      "lookback_days": 8,
+      "overall_verdict": "negative",
+      "email_summary": "MSCI exclusion hit Metaplanet with a 25% price decline and heavy index-driven selling into Nov 30 close.",
+      "bottom_line": "The MSCI Japan Small Cap deletion materialized as expected on Nov 30 with a confirmed sell-off (25% drawdown since the Nov 11 announcement, 2.6x average volume on exclusion day), while the parent company remains in capital-preservation mode with no new BTC purchases since September and the buyback program apparently paused since mid-November. The only incremental positive is continued small BTC accumulation by the Super League/Superplanet US subsidiary ahead of the pending 2,100 BTC contribution, which does not change the near-term dilution/flow picture for 3350.T shareholders.",
+      "snapshot": {
+        "holdings": "44,000 BTC (as of Sept 30, 2026; no new parent-company purchases confirmed since then)",
+        "share_price": 173.0,
+        "mnav": 0.51,
+        "as_of": "2026-11-30"
+      },
+      "source_conflicts": [
+        "mNAV estimates vary across sources from 0.49x to 0.55x depending on the reporting date (Nov 12 vs Nov 20 vs undated dashboard figures); treat any single mNAV print as approximate.",
+        "Share price snapshots conflict slightly across sources for Nov 30 (¥173 close per Crypto Times vs ¥176-178 intraday per JapanIR); used the confirmed close price."
+      ],
+      "updates": [
+        {
+          "date": "2026-11-30",
+          "headline": "MSCI exclusion executes; shares fall 25% since announcement",
+          "what_happened": "MSCI's removal of Metaplanet from the Japan Small Cap Index took effect at the close of trading on November 30, 2026, as previously confirmed. Shares closed down 5.5% to ¥173 on more than double the recent average daily volume, and are down roughly 25% since the November 11 announcement, consistent with index-fund selling into the rebalance.",
+          "assessment": "negative",
+          "thesis_fit": "Confirms the anticipated negative flow impact from MSCI exclusion materialized as a sharp, volume-driven sell-off, reinforcing passive-fund outflow pressure on the stock independent of BTC fundamentals.",
+          "severity": "digest",
+          "confidence": "secondary only",
+          "source_url": "https://crypto-times.jp/news-metaplanet-strategy-msci-removal/"
+        },
+        {
+          "date": "2026-11-28",
+          "headline": "US subsidiary Super League adds 8 BTC ahead of Superplanet deal",
+          "what_happened": "Metaplanet's planned U.S. subsidiary, Super League (soon to be renamed Superplanet), purchased 8 more BTC between November 25-28, 2026, bringing its own holdings to 55 BTC. This is separate from and precedes the previously disclosed 2,100 BTC in-kind contribution from Metaplanet that is expected to close in Q4 2026, after which Metaplanet would own roughly 95.7% of the renamed entity.",
+          "assessment": "neutral",
+          "thesis_fit": "Small, incremental BTC accumulation by the pre-closing US subsidiary signals the Superplanet transaction is progressing on schedule but does not change near-term BTC-per-share economics at the parent level, where no new BTC purchases have been confirmed since September 30.",
+          "severity": "digest",
+          "confidence": "secondary only",
+          "source_url": "https://cryptobriefing.com/metaplanet-super-league-buys-8-bitcoin/"
+        }
+      ]
+    },
+    {
       "generated_at": "2026-11-23T19:20:44.475004+00:00",
       "lookback_days": 8,
       "overall_verdict": "neutral",

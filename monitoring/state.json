@@ -549,6 +549,81 @@
       "id": "bfdcff8fd70646",
       "label": "sector: CFTC approves blockchain-based derivatives exchange TLD Markets",
       "date": "2026-11-16"
+    },
+    {
+      "id": "777fe10f3ec092",
+      "label": "mstr: Strategy buys 1,195 BTC, largest weekly buy since Sept",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "f15425f457d43f",
+      "label": "mstr: MSCI removes MSTR from indexes, forced selling begins",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "b01cdbf3fb1779",
+      "label": "mstr: Monness Crespi cuts MSTR target to $59, keeps Sell",
+      "date": "2026-11-23"
+    },
+    {
+      "id": "ec617b66373086",
+      "label": "metaplanet: MSCI exclusion executes; shares fall 25% since announcement",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "0adfd74dda7eb4",
+      "label": "metaplanet: US subsidiary Super League adds 8 BTC ahead of Superplanet deal",
+      "date": "2026-11-28"
+    },
+    {
+      "id": "55d9582f72ede0",
+      "label": "asst: Strive buys 48 BTC, holdings reach 43,452 BTC",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "ac640e219890ce",
+      "label": "asst: Director Arshia Sarkhani resigns from Strive board",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "730fcf1e7c49c9",
+      "label": "asst: Strive bought no BTC Nov 13-20, holdings flat at 43,404",
+      "date": "2026-11-23"
+    },
+    {
+      "id": "40a93f9194f3cd",
+      "label": "bitmine: BitMine's weekly 8-K: ETH holdings reach 6.09M tokens",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "8043144cb4d7cb",
+      "label": "bitmine: Tom Lee ties ETH buying to AI encryption-crack fears",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "b69bccd5f4fc99",
+      "label": "sector: Trump-backed WLFI lending pool nearly runs dry",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "444efff9c2c999",
+      "label": "sector: Treasury firms sell crypto to cut debt amid deleveraging",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "edef1e08e8d81f",
+      "label": "sector: Bitcoin ETFs post record monthly outflows in November",
+      "date": "2026-11-27"
+    },
+    {
+      "id": "2bf248f9f09f85",
+      "label": "sector: MSCI index exclusions take effect, est. $2.8B forced selling",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "67000fb462ab6d",
+      "label": "sector: Senate Democrats demand SEC rescind crypto deregulation",
+      "date": "2026-11-25"
     }
   ]
 }

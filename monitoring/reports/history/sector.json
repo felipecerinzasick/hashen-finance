@@ -2,6 +2,57 @@
   "slug": "sector",
   "entries": [
     {
+      "generated_at": "2026-11-30T20:21:04.603477+00:00",
+      "bottom_line": "Deleveraging deepened sector-wide this week: record Bitcoin ETF outflows, a Trump-linked crypto lending pool nearly froze, and MSCI's exclusion of Strategy/Metaplanet/Yellow Cake went into force, all while Senate Democrats escalated pressure on the SEC's crypto deregulation agenda ahead of a near-certain December Fed hike.",
+      "updates": [
+        {
+          "date": "2026-11-30",
+          "headline": "Trump-backed WLFI lending pool nearly runs dry",
+          "what_happened": "A Dolomite USD1 lending pool tied to Trump-family-backed World Liberty Financial, holding about $105 million in deposits, saw available liquidity collapse from $39.2 million to as little as 22 cents after WLFI's token price fell more than 50% over the weekend. World Liberty sold treasury-held ETH and mETH, closed one of three Dolomite lending positions, and consolidated collateral to cut liquidation risk, while the USD1 stablecoin briefly slipped to 94 cents before recovering.",
+          "assessment": "negative",
+          "severity": "alert",
+          "confidence": "secondary only",
+          "source_url": "https://qz.com/world-liberty-wlfi-crash-dolomite-usd1-pool-113026"
+        },
+        {
+          "date": "2026-11-30",
+          "headline": "Treasury firms sell crypto to cut debt amid deleveraging",
+          "what_happened": "Treasury firms like BTCS and Bit Digital have sold ether to reduce their secured loans and avoid margin calls as bitcoin heads for its worst month since 2022, with analysts noting the balance-sheet picture (cash, remaining debt, and NAV discount) now determines which firms can absorb further pain.",
+          "assessment": "negative",
+          "severity": "digest",
+          "confidence": "secondary only",
+          "source_url": "https://www.forbes.com/sites/murtuza-merchant/2026/11/30/crypto-borrowers-rush-to-cut-debt-as-trump-backed-pool-runs-dry/"
+        },
+        {
+          "date": "2026-11-27",
+          "headline": "Bitcoin ETFs post record monthly outflows in November",
+          "what_happened": "US spot Bitcoin ETFs recorded a fifth straight weekly outflow ($1.64B) for the week of Nov. 23–27, pushing November's cumulative outflows to roughly $5.78 billion — about 28% above the prior monthly record of $4.51 billion set in June. BlackRock's IBIT accounted for roughly 82% of the week's redemptions, and net assets fell to $71.34 billion from $98.12 billion at the start of the month.",
+          "assessment": "negative",
+          "severity": "alert",
+          "confidence": "secondary only",
+          "source_url": "https://coinmarketcap.com/academy/article/bitcoin-etf-outflows-five-straight-weeks"
+        },
+        {
+          "date": "2026-12-01",
+          "headline": "MSCI index exclusions take effect, est. $2.8B forced selling",
+          "what_happened": "MSCI's removal of Strategy, Metaplanet, and uranium holder Yellow Cake from the ACWI IMI index — after applying its new non-operating-company screen for the first time — became effective after the Nov. 30 close. Strategy estimated the change could trigger about $2.8 billion in forced sales by index-tracking funds, with Ethereum treasury firm SharpLink remaining on MSCI's watch list for future reviews.",
+          "assessment": "negative",
+          "severity": "alert",
+          "confidence": "secondary only",
+          "source_url": "https://www.tokenpost.com/news/business/64638"
+        },
+        {
+          "date": "2026-11-25",
+          "headline": "Senate Democrats demand SEC rescind crypto deregulation",
+          "what_happened": "Senators Warren, Van Hollen, and Smith sent two letters to SEC Chair Paul Atkins demanding withdrawal of the proposed Regulation Crypto Assets rule (a tailored, lighter-oversight fundraising regime for crypto offerings) and the Innovation Exemption order easing registration for tokenized-securities trading venues. The letters argue both measures let crypto firms evade securities laws and weaken state jurisdiction, adding to oversight risk facing the SEC's deregulatory crypto agenda once Democrats take control of Congress in January.",
+          "assessment": "negative",
+          "severity": "digest",
+          "confidence": "primary source",
+          "source_url": "https://www.banking.senate.gov/newsroom/minority/warren-van-hollen-and-colleagues-call-on-sec-to-rescind-efforts-to-create-special-treatment-for-crypto-assets-and-tokenized-securities"
+        }
+      ]
+    },
+    {
       "generated_at": "2026-11-23T19:20:44.475089+00:00",
       "bottom_line": "Sector risk sentiment deteriorated sharply this week as MSCI's finalized index-exclusion list took effect, Bitcoin and Ether ETFs posted their worst outflows in months, Fed officials hardened toward a December hike (with Dec 9 odds near 90-95%), and widening treasury-company mNAV discounts are choking off the equity-issuance financing loop that funded years of corporate Bitcoin accumulation.",
       "updates": [

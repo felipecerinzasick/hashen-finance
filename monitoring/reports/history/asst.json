@@ -2,6 +2,55 @@
   "slug": "asst",
   "entries": [
     {
+      "generated_at": "2026-11-30T20:21:04.603388+00:00",
+      "lookback_days": 8,
+      "overall_verdict": "neutral",
+      "email_summary": "Strive adds 48 BTC to reach 43,452 BTC but director resigns from board as stock sits near 52-week lows.",
+      "bottom_line": "Strive continues incremental BTC accumulation funded by small ATM share/preferred sales, keeping the treasury story intact but adding further dilution while most of the stack remains underwater. A board resignation (non-adversarial) and shares trading below implied BTC NAV add modest governance and market-trust noise without changing the core thesis.",
+      "snapshot": {
+        "holdings": "43,452 BTC (as of Nov 27, 2026)",
+        "share_price": 15.12,
+        "mnav": 0.74,
+        "as_of": "2026-11-30"
+      },
+      "source_conflicts": [
+        "Market cap figures for ASST vary slightly across sources ($1.92B vs $1.99B) depending on exact intraday timestamp on Nov 30.",
+        "Share price quotes for Nov 30 range from $15.12 to $15.74 intraday across different data providers."
+      ],
+      "updates": [
+        {
+          "date": "2026-11-30",
+          "headline": "Strive buys 48 BTC, holdings reach 43,452 BTC",
+          "what_happened": "Strive filed an 8-K disclosing it purchased 48 bitcoin between November 21 and 29 at an average cost of roughly $62,257 per coin, including fees, lifting total holdings from 43,404 to 43,452 BTC. The purchase was funded by small at-the-market sales of 365,526 Class A shares for $5.5 million and 32,801 SATS preferred shares for $3 million, while cash slipped slightly to $461.8 million.",
+          "assessment": "neutral",
+          "thesis_fit": "Continued accumulation keeps the Bitcoin-per-share growth story alive, but the purchase price is well above current spot (~$59,500), meaning this tranche is immediately underwater, pressuring the NAV narrative.",
+          "severity": "digest",
+          "confidence": "primary source",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026076123"
+        },
+        {
+          "date": "2026-11-30",
+          "headline": "Director Arshia Sarkhani resigns from Strive board",
+          "what_happened": "Strive disclosed that CMO and director Arshia Sarkhani notified the company on November 27 of his resignation from the board effective November 30, to focus on his executive duties; the board will shrink from 10 to 9 members without replacing the seat. The company stated the departure was not due to any disagreement over operations, policies, or practices, and framed it as part of an effort to increase the proportion of independent directors.",
+          "assessment": "neutral",
+          "thesis_fit": "A board governance change at a non-adversarial exec-level seat is a minor structural shift; framing around increasing board independence could be mildly positive for governance credibility, but any board departure during a dilution-heavy, underwater-treasury period warrants continued monitoring.",
+          "severity": "digest",
+          "confidence": "primary source",
+          "source_url": "https://secwatch.observer/filing/0001628280-26-076123"
+        },
+        {
+          "date": "2026-11-23",
+          "headline": "Strive bought no BTC Nov 13-20, holdings flat at 43,404",
+          "what_happened": "A Monday 8-K confirmed Strive purchased no bitcoin and sold no Class A, SATA, or SATS shares via its ATM programs between November 13 and 20, leaving holdings unchanged at 43,404 BTC and cash at $462.4 million.",
+          "assessment": "neutral",
+          "thesis_fit": "A second pause in buying/ATM issuance within the quarter signals management discipline around not issuing stock or buying BTC at unfavorable prices, consistent with a measured capital-allocation approach, though it also reflects a slowing pace of treasury growth.",
+          "severity": "digest",
+          "confidence": "primary source",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/0001920406/000162828026075372/asst-20261123.htm"
+        }
+      ]
+    },
+    {
       "generated_at": "2026-11-23T19:20:44.475012+00:00",
       "lookback_days": 8,
       "overall_verdict": "neutral",

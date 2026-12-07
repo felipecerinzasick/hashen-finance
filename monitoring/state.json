@@ -624,6 +624,116 @@
       "id": "67000fb462ab6d",
       "label": "sector: Senate Democrats demand SEC rescind crypto deregulation",
       "date": "2026-11-25"
+    },
+    {
+      "id": "80ed5351086f22",
+      "label": "mstr: NSA quantum-crypto warning crashes BTC, MSTR falls ~19%",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "7e02628db0afca",
+      "label": "mstr: Saylor dismisses quantum threat, rules out coin freeze",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "4c958075358a82",
+      "label": "mstr: Strategy buys 500 BTC at cheapest price since 2024",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "5de7668cc2db30",
+      "label": "mstr: 92% of new stock-sale proceeds funded STRC buyback, not BTC",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "eb015851622ea0",
+      "label": "mstr: STRC preferred slides to multi-month low amid BTC rout",
+      "date": "2026-12-05"
+    },
+    {
+      "id": "d8311d04a73ced",
+      "label": "metaplanet: Metaplanet drops 100K BTC target, may sell 15% of BTC",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "3059ebbe3ab2a4",
+      "label": "metaplanet: Buyback stalls at zero shares despite priority pledge",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "a1c087b8a265fb",
+      "label": "metaplanet: Superplanet closes Nasdaq listing with large warrant grant",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "4cbf41864dcbad",
+      "label": "metaplanet: Metaplanet stops disclosing individual BTC wallet addresses",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "cf4166adbdc59a",
+      "label": "asst: Strive buys dip, becomes 2nd-largest public BTC holder",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "b63187bcab6d7a",
+      "label": "asst: 8-K/A corrects ATM share count by 10x error",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "49e0d44696b705",
+      "label": "asst: ASST shares fall ~20% amid bitcoin, quantum-security selloff",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "40daf6c4a65f14",
+      "label": "bitmine: ETH holdings hit 6.10M but treasury value falls to $9.5B",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "1f1a899ec9f4a1",
+      "label": "bitmine: Tom Lee ties crypto selloff to post-quantum crypto warning",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "b104e34394a8bf",
+      "label": "bitmine: Tom Lee makes first open-market BMNR purchase in months",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "8997c310374b7f",
+      "label": "bitmine: Board declares $0.01 per share cash dividend",
+      "date": "2026-11-25"
+    },
+    {
+      "id": "8ad1a8a9d82a6d",
+      "label": "bitmine: mNAV discount persists as ETH and BMNR both slide",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "22bdb6e1b6811c",
+      "label": "sector: NSA advisory on quantum risk triggers crypto-wide selloff",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "8ab8d8828e7a70",
+      "label": "sector: Bitcoin hits two-year low amid record leveraged liquidations",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "c68c0b3ecf3db3",
+      "label": "sector: Bitcoin ETFs post second-largest weekly outflow on record",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "5ed7454fd79330",
+      "label": "sector: SEC crypto custody rule comment period formally closes",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "70116f41ae2d1f",
+      "label": "sector: Bitcoin treasury firms diverge between buying and selling",
+      "date": "2026-12-04"
     }
   ]
 }

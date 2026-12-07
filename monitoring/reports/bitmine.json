@@ -3,38 +3,70 @@
   "name": "BitMine Immersion",
   "ticker": "BMNR",
   "dashboard_url": "https://hashen-finance.onrender.com/dashboard/stocks/treasury/bitmine/",
-  "generated_at": "2026-11-30T20:21:04.603394+00:00",
+  "generated_at": "2026-12-07T20:53:30.313617+00:00",
   "lookback_days": 8,
   "snapshot": {
-    "holdings": "6,093,204 ETH (~4.98% of ETH supply), 216 BTC, plus Beast Industries/Eightco/other 'moonshot' stakes; total crypto+cash+moonshots ~$10.9B as of Nov 29, 2026",
-    "share_price": 13.88,
-    "mnav": 0.8,
-    "as_of": "2026-11-30"
+    "holdings": "6,101,827 ETH (~4.99% of ETH supply), 216 BTC, $180M Beast Industries stake, $55M Eightco stake",
+    "share_price": 11.72,
+    "mnav": null,
+    "as_of": "2026-12-07"
   },
-  "overall_verdict": "neutral",
-  "email_summary": "BitMine's weekly 8-K shows ETH treasury growing to 6.09M tokens but cash reserves keep thinning and staked ETH count stays frozen.",
-  "bottom_line": "BitMine continued its unbroken weekly ETH buying streak and pushed holdings to 6.09 million tokens, but shrinking cash reserves and a staked-ETH count that has not moved in five weeks keep raising questions about financing runway and staking execution. Tom Lee's new AI/encryption commentary is narrative color rather than a concrete treasury-policy catalyst.",
-  "source_conflicts": [],
+  "overall_verdict": "negative",
+  "email_summary": "BitMine keeps buying ETH through the crash, but holdings value fell to $9.5B and stock hit new lows near $11.72.",
+  "bottom_line": "BitMine maintained its weekly ETH accumulation discipline and saw a small insider buy from Tom Lee, but a 13% weekly ETH price drop cut total treasury value to $9.5B from $10.9B and staked ETH has been frozen at 5.227M for over a month. The widening-to-persisting discount to NAV (estimates range 0.72x-0.89x across trackers) confirms the capital-markets accretion engine remains shut, leaving buybacks and a token $0.01 dividend as the only visible capital-return levers.",
+  "source_conflicts": [
+    "mNAV/discount-to-NAV estimates conflict across trackers: simplemining.io cites ~0.87x as of Nov 23; tickeron.com cites a 0.77-0.89x range as of Dec 3; bmnrmnavtracker.com shows 0.72x (dated reference unclear); no single authoritative current figure available."
+  ],
   "updates": [
     {
-      "date": "2026-11-30",
-      "headline": "BitMine's weekly 8-K: ETH holdings reach 6.09M tokens",
-      "what_happened": "BitMine's Nov 30 8-K disclosed it bought 7,640 more ETH in the week to Nov 29, lifting its treasury to 6,093,204 ETH (4.98% of supply) valued using a Coinbase reference price of $1,670. Total crypto, cash and 'moonshot' holdings fell to $10.9 billion from $11.1 billion a week earlier as the ETH price dropped, and cash & marketable securities declined further to $374 million, continuing a ten-week downtrend from $714 million in September. Staked ETH remained unchanged at 5,227,037 tokens for the fifth straight week even as total holdings grew, projected to generate roughly $263 million in annualized staking revenue at current scale, down from $285 million two weeks earlier.",
-      "assessment": "neutral",
-      "thesis_fit": "Continued weekly ETH accumulation supports the treasury-growth thesis, but a stagnant staked-ETH count alongside shrinking cash reserves reinforces concerns about financing runway and staking execution pace.",
-      "severity": "digest",
+      "date": "2026-12-07",
+      "headline": "ETH holdings hit 6.10M but treasury value falls to $9.5B",
+      "what_happened": "BitMine's weekly 8-K disclosed it added 8,623 ETH, bringing total holdings to 6,101,827 ETH (4.99% of supply), but total crypto, cash and marketable securities fell to $9.5 billion from $10.9 billion a week earlier as the reference ETH price dropped to $1,451 from $1,670, a roughly 13% weekly decline. Staked ETH remained unchanged at 5,227,037 tokens, the same level reported since early November.",
+      "assessment": "negative",
+      "thesis_fit": "Continued ETH accumulation shows buying discipline, but the sharp value erosion and flat staking totals undercut the ETH-per-share and staking-economics parts of the thesis.",
+      "severity": "alert",
       "confidence": "primary source",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001829311/000149315226054588/ex99-1.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226055522/ex99-1.htm"
     },
     {
-      "date": "2026-11-30",
-      "headline": "Tom Lee ties ETH buying to AI encryption-crack fears",
-      "what_happened": "In the same release, Chairman Tom Lee linked the week's ETH purchase to growing concern that advances in agentic AI could threaten standard encryption (citing chatter that 2048-bit RSA may have been compromised), arguing this will push institutions toward blockchain-based settlement. The commentary accompanied the routine weekly holdings disclosure rather than any new financing or treasury-policy action.",
+      "date": "2026-12-07",
+      "headline": "Tom Lee ties crypto selloff to post-quantum crypto warning",
+      "what_happened": "In the weekly Chairman's message, Tom Lee linked the broader crypto selloff to a December 2 joint statement from major tech firms including Amazon, Anthropic, Apple, Google, Meta, Microsoft, OpenAI and Oracle urging a shift to post-quantum cryptography. Lee characterized the market reaction as a \"fire, ready, aim\" overreaction and continued buying ETH through the dip.",
       "assessment": "neutral",
-      "thesis_fit": "Narrative-driven commentary with no concrete treasury-policy or financing implication; watch for whether it is followed by actual institutional MAVAN adoption rather than remaining promotional framing.",
+      "thesis_fit": "Management's narrative framing of the selloff is a qualitative data point on governance and communication discipline but does not change treasury fundamentals.",
       "severity": "digest",
       "confidence": "primary source",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/0001829311/000149315226054588/ex99-1.htm"
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226055522/ex99-1.htm"
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "Tom Lee makes first open-market BMNR purchase in months",
+      "what_happened": "Insider filings show Tom Lee bought 6,944 BMNR shares at a weighted average price of $14.24 (~$98,880 total) on December 1, his first open-market personal purchase in roughly 16 months, as the stock traded near multi-month lows amid the ETH slump.",
+      "assessment": "positive",
+      "thesis_fit": "A rare personal insider buy signals management confidence at depressed prices, a modest offset to governance concerns around dilution and staking transparency.",
+      "severity": "digest",
+      "confidence": "secondary only",
+      "source_url": "https://news.bitcoin.com/featured/tom-lee-doubles-down-bitmine-stock-eth-slump-deepens/"
+    },
+    {
+      "date": "2026-11-25",
+      "headline": "Board declares $0.01 per share cash dividend",
+      "what_happened": "BitMine's Board declared a $0.01 per share cash dividend on common stock, payable December 29, 2026 to holders of record as of December 8, 2026.",
+      "assessment": "neutral",
+      "thesis_fit": "A token capital return amid a persistent NAV discount is a minor positive for capital discipline but is too small to materially affect the ETH-accumulation thesis.",
+      "severity": "digest",
+      "confidence": "primary source",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/0001829311/000149315226054131/ex99-1.htm"
+    },
+    {
+      "date": "2026-12-03",
+      "headline": "mNAV discount persists as ETH and BMNR both slide",
+      "what_happened": "Multiple trackers show BMNR continuing to trade at a discount to its ETH net asset value, with estimates ranging roughly 0.72x-0.89x depending on source and date, down from premium levels seen earlier in 2026. One analysis noted BMNR fell 34% in 30 days as ETH weakened from above $2,200 to around $1,660 over the period.",
+      "assessment": "negative",
+      "thesis_fit": "A sustained sub-1.0x mNAV closes the accretive at-the-market issuance channel that previously funded ETH accumulation, forcing reliance on buybacks instead of growth-funding share sales.",
+      "severity": "digest",
+      "confidence": "secondary only",
+      "source_url": "https://tickeron.com/blogs/bitmine-immersion-technologies-bmnr-falls-34-in-30-days-as-ethereum-weakens-53057/"
     }
   ]
 }

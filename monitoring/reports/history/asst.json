@@ -2,6 +2,55 @@
   "slug": "asst",
   "entries": [
     {
+      "generated_at": "2026-12-07T20:53:30.313613+00:00",
+      "lookback_days": 8,
+      "overall_verdict": "neutral",
+      "email_summary": "Strive became the #2 public Bitcoin holder buying the dip at $44,920/BTC, but filed a share-count correction and shares fell ~30% in five days.",
+      "bottom_line": "Strive's opportunistic bitcoin purchase during Friday's crash reinforces the no-debt, buy-the-dip treasury narrative and vaults it to second-largest public holder, but a same-day 8-K/A correcting a share-count error (10x overstatement) is a modest governance/controls flag. Net effect is roughly neutral: accumulation discipline offsets a filing-accuracy miss, while the stock's sharp decline reflects broader bitcoin/crypto-security volatility rather than a thesis-specific negative.",
+      "snapshot": {
+        "holdings": "44,210.2 BTC (as of Dec 7, 2026 settlement)",
+        "share_price": 11.7,
+        "mnav": null,
+        "as_of": "2026-12-07"
+      },
+      "source_conflicts": [
+        "mNAV figures conflict sharply across trackers and dates: TheBlock showed 0.59x as of Nov 30 at $10.35/share, while other trackers (Galaxy Mind, bitcoinquant) show figures from 0.75x to 1.15x from different, older snapshot dates — none post-date the Dec 5 Friday crash, so no reliable current mNAV is available.",
+        "Analyst consensus price target figures differ by source: stockanalysis.com cites $40.60 (5 analysts) while MarketBeat cites $32.80 consensus (7 analysts) in the same week."
+      ],
+      "updates": [
+        {
+          "date": "2026-12-07",
+          "headline": "Strive buys dip, becomes 2nd-largest public BTC holder",
+          "what_happened": "Strive disclosed in an 8-K that it purchased 90 BTC at ~$51,050 average between Nov 28-Dec 6, then bought an additional 667.85 BTC for about $30.0 million at $44,920 per coin after Friday's crypto crash. Once settled, total holdings reached 44,210.2 BTC, which the company said makes it the world's second-largest publicly traded corporate bitcoin holder after Strategy.",
+          "assessment": "positive",
+          "thesis_fit": "Opportunistic buying at the lowest disclosed price since 2025 and a new holdings milestone supports the durable Bitcoin-per-share accumulation story central to the thesis.",
+          "severity": "alert",
+          "confidence": "primary source",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026077537/asst-20261207.htm"
+        },
+        {
+          "date": "2026-12-07",
+          "headline": "8-K/A corrects ATM share count by 10x error",
+          "what_happened": "Strive filed a Form 8-K/A same-day amendment correcting its original 8-K, which had misstated Class A shares sold under its at-the-market program for Nov 27-Dec 4 as 2,421,749 when the actual figure was 157,300 shares (gross proceeds unchanged at $2.422 million). The amendment also confirmed settlement of the 667.85 BTC purchase.",
+          "assessment": "negative",
+          "thesis_fit": "A material reporting error in dilution-relevant ATM disclosure, even if quickly corrected, is a minor red flag for internal-control quality that the checklist specifically monitors.",
+          "severity": "digest",
+          "confidence": "primary source",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/0001920406/000162828026077662/asst-20261207.htm"
+        },
+        {
+          "date": "2026-12-03",
+          "headline": "ASST shares fall ~20% amid bitcoin, quantum-security selloff",
+          "what_happened": "Strive shares dropped sharply over several sessions (roughly 30% over five trading days) as bitcoin fell toward $48,000-$51,000 amid a broader crypto selloff triggered partly by an NSA advisory urging rapid adoption of post-quantum cryptography. CEO Matt Cole reiterated that Strive carries no debt and said bitcoin could fall to near zero and the company would still survive.",
+          "assessment": "neutral",
+          "thesis_fit": "Reflects the high-beta, Bitcoin-linked volatility inherent to the thesis rather than a company-specific operational or governance failure.",
+          "severity": "digest",
+          "confidence": "secondary only",
+          "source_url": "https://bitcoinmagazine.com/news/strive-asst-buys-758-bitcoin"
+        }
+      ]
+    },
+    {
       "generated_at": "2026-11-30T20:21:04.603388+00:00",
       "lookback_days": 8,
       "overall_verdict": "neutral",

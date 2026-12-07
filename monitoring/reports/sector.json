@@ -1,51 +1,51 @@
 {
-  "bottom_line": "Deleveraging deepened sector-wide this week: record Bitcoin ETF outflows, a Trump-linked crypto lending pool nearly froze, and MSCI's exclusion of Strategy/Metaplanet/Yellow Cake went into force, all while Senate Democrats escalated pressure on the SEC's crypto deregulation agenda ahead of a near-certain December Fed hike.",
+  "bottom_line": "An NSA post-quantum cryptography advisory triggered a two-year-low Bitcoin crash with record derivatives liquidations and the second-largest weekly spot ETF outflow on record, splitting bitcoin treasury companies between continued accumulation and defensive deleveraging just as the SEC's crypto custody comment window closed and the Fed heads into its Dec 8-9 meeting.",
   "updates": [
     {
-      "date": "2026-11-30",
-      "headline": "Trump-backed WLFI lending pool nearly runs dry",
-      "what_happened": "A Dolomite USD1 lending pool tied to Trump-family-backed World Liberty Financial, holding about $105 million in deposits, saw available liquidity collapse from $39.2 million to as little as 22 cents after WLFI's token price fell more than 50% over the weekend. World Liberty sold treasury-held ETH and mETH, closed one of three Dolomite lending positions, and consolidated collateral to cut liquidation risk, while the USD1 stablecoin briefly slipped to 94 cents before recovering.",
+      "date": "2026-12-02",
+      "headline": "NSA advisory on quantum risk triggers crypto-wide selloff",
+      "what_happened": "On December 2, 2026 the NSA issued Cybersecurity Advisory PP-26-4956 urging owners of National Security Systems to immediately accelerate migration to post-quantum cryptography, citing AI-driven advances and 'harvest now, decrypt later' risks; the advisory did not name Bitcoin or identify any proven exploit. Markets nonetheless reacted sharply: Bitcoin fell as much as 21% in roughly 36 hours to around $41,679, and total crypto market capitalization shrank by an estimated $100-200 billion.",
+      "assessment": "negative",
+      "severity": "alert",
+      "confidence": "primary source",
+      "source_url": "https://wisevoter.com/world/us/2026/12/06/nsa-advisory-post-quantum-cryptography-migration"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Bitcoin hits two-year low amid record leveraged liquidations",
+      "what_happened": "Bitcoin fell from about $59,600 to a two-year low near $40,800 between December 3-5, roughly 68% below its October 2025 peak, as CoinGlass recorded $3.67 billion in liquidations on December 4 alone, the fifth-largest single day in its history and overwhelmingly long positions. Standard Chartered's digital-assets research head slashed the bank's bitcoin price targets the same week as the sell-off deepened.",
       "assessment": "negative",
       "severity": "alert",
       "confidence": "secondary only",
-      "source_url": "https://qz.com/world-liberty-wlfi-crash-dolomite-usd1-pool-113026"
+      "source_url": "https://beforepump.com/blog/bitcoin-crash-december-2026/"
     },
     {
-      "date": "2026-11-30",
-      "headline": "Treasury firms sell crypto to cut debt amid deleveraging",
-      "what_happened": "Treasury firms like BTCS and Bit Digital have sold ether to reduce their secured loans and avoid margin calls as bitcoin heads for its worst month since 2022, with analysts noting the balance-sheet picture (cash, remaining debt, and NAV discount) now determines which firms can absorb further pain.",
-      "assessment": "negative",
-      "severity": "digest",
-      "confidence": "secondary only",
-      "source_url": "https://www.forbes.com/sites/murtuza-merchant/2026/11/30/crypto-borrowers-rush-to-cut-debt-as-trump-backed-pool-runs-dry/"
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "Bitcoin ETFs post record monthly outflows in November",
-      "what_happened": "US spot Bitcoin ETFs recorded a fifth straight weekly outflow ($1.64B) for the week of Nov. 23–27, pushing November's cumulative outflows to roughly $5.78 billion — about 28% above the prior monthly record of $4.51 billion set in June. BlackRock's IBIT accounted for roughly 82% of the week's redemptions, and net assets fell to $71.34 billion from $98.12 billion at the start of the month.",
+      "date": "2026-12-04",
+      "headline": "Bitcoin ETFs post second-largest weekly outflow on record",
+      "what_happened": "US spot Bitcoin ETFs lost about $1.8 billion in the week ended December 4, their second-worst week ever behind only a February 2025 correction, with BlackRock's IBIT accounting for roughly 85% of withdrawals. Spot Ether ETFs lost $364.7 million, their tenth consecutive week of outflows and the longest losing streak since launch.",
       "assessment": "negative",
       "severity": "alert",
       "confidence": "secondary only",
-      "source_url": "https://coinmarketcap.com/academy/article/bitcoin-etf-outflows-five-straight-weeks"
+      "source_url": "https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026/"
     },
     {
-      "date": "2026-12-01",
-      "headline": "MSCI index exclusions take effect, est. $2.8B forced selling",
-      "what_happened": "MSCI's removal of Strategy, Metaplanet, and uranium holder Yellow Cake from the ACWI IMI index — after applying its new non-operating-company screen for the first time — became effective after the Nov. 30 close. Strategy estimated the change could trigger about $2.8 billion in forced sales by index-tracking funds, with Ethereum treasury firm SharpLink remaining on MSCI's watch list for future reviews.",
-      "assessment": "negative",
-      "severity": "alert",
-      "confidence": "secondary only",
-      "source_url": "https://www.tokenpost.com/news/business/64638"
-    },
-    {
-      "date": "2026-11-25",
-      "headline": "Senate Democrats demand SEC rescind crypto deregulation",
-      "what_happened": "Senators Warren, Van Hollen, and Smith sent two letters to SEC Chair Paul Atkins demanding withdrawal of the proposed Regulation Crypto Assets rule (a tailored, lighter-oversight fundraising regime for crypto offerings) and the Innovation Exemption order easing registration for tokenized-securities trading venues. The letters argue both measures let crypto firms evade securities laws and weaken state jurisdiction, adding to oversight risk facing the SEC's deregulatory crypto agenda once Democrats take control of Congress in January.",
-      "assessment": "negative",
+      "date": "2026-12-07",
+      "headline": "SEC crypto custody rule comment period formally closes",
+      "what_happened": "The SEC's proposed Adviser and Regulated Fund Custody Rules, including the first dedicated crypto custody framework allowing conditional self-custody and state trust companies as qualified custodians, closed for public comment on December 7, 2026 under File No. S7-2026-35. The proposal remains unfinalized, with no transition period specified and the Commission now reviewing comments before any final rule.",
+      "assessment": "neutral",
       "severity": "digest",
       "confidence": "primary source",
-      "source_url": "https://www.banking.senate.gov/newsroom/minority/warren-van-hollen-and-colleagues-call-on-sec-to-rescind-efforts-to-create-special-treatment-for-crypto-assets-and-tokenized-securities"
+      "source_url": "https://www.oneclickpolitics.com/regulations/18725-adviser-and-regulated-fund-custody-rules-crypto-custody-rule"
+    },
+    {
+      "date": "2026-12-04",
+      "headline": "Bitcoin treasury firms diverge between buying and selling",
+      "what_happened": "Amid the crash, bitcoin treasury companies split sharply in strategy: some continued dollar-cost-averaging accumulation while others moved to reduce holdings, including a major Japanese treasury firm opening its policy to sell up to 15% of its bitcoin and scrapping its year-end accumulation target. Market commentary framed this as evidence that the broader treasury-company cohort is moving from uniform accumulation to a more defensive, bifurcated posture.",
+      "assessment": "negative",
+      "severity": "digest",
+      "confidence": "secondary only",
+      "source_url": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139"
     }
   ],
-  "generated_at": "2026-11-30T20:21:04.603477+00:00"
+  "generated_at": "2026-12-07T20:53:30.313696+00:00"
 }

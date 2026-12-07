@@ -3,41 +3,61 @@
   "name": "Metaplanet",
   "ticker": "3350.T / MTPLF / DN3.F",
   "dashboard_url": "https://hashen-finance.onrender.com/dashboard/stocks/treasury/metaplanet/",
-  "generated_at": "2026-11-30T20:21:04.603382+00:00",
+  "generated_at": "2026-12-07T20:53:30.313608+00:00",
   "lookback_days": 8,
   "snapshot": {
-    "holdings": "44,000 BTC (as of Sept 30, 2026; no new parent-company purchases confirmed since then)",
-    "share_price": 173.0,
-    "mnav": 0.51,
-    "as_of": "2026-11-30"
+    "holdings": "44,000 BTC as of Sep 30, 2026 (pre-transfer basis); Metaplanet also holds ~92.2% economic interest in US subsidiary Superplanet's 2,155 BTC after a 2,100 BTC in-kind contribution on Dec 1-2",
+    "share_price": 127.0,
+    "mnav": 0.65,
+    "as_of": "2026-12-07"
   },
   "overall_verdict": "negative",
-  "email_summary": "MSCI exclusion hit Metaplanet with a 25% price decline and heavy index-driven selling into Nov 30 close.",
-  "bottom_line": "The MSCI Japan Small Cap deletion materialized as expected on Nov 30 with a confirmed sell-off (25% drawdown since the Nov 11 announcement, 2.6x average volume on exclusion day), while the parent company remains in capital-preservation mode with no new BTC purchases since September and the buyback program apparently paused since mid-November. The only incremental positive is continued small BTC accumulation by the Super League/Superplanet US subsidiary ahead of the pending 2,100 BTC contribution, which does not change the near-term dilution/flow picture for 3350.T shareholders.",
+  "email_summary": "Metaplanet scrapped its 100K BTC target, opened the door to selling 15% of its Bitcoin, and bought back zero shares in late November despite a pledge, while shares hit a new YTD low.",
+  "bottom_line": "This week brought a cluster of thesis-negative signals: management abandoned its flagship accumulation target, authorized BTC sales to fund buybacks, yet failed to actually execute any repurchases for over two weeks even as mNAV traded below 1.0x. The Nasdaq listing of US subsidiary Superplanet adds a new capital vehicle but also complexity, large warrant overhang, and reduced wallet transparency, while the stock fell to a fresh year-to-date low on mounting unrealized BTC losses.",
   "source_conflicts": [
-    "mNAV estimates vary across sources from 0.49x to 0.55x depending on the reporting date (Nov 12 vs Nov 20 vs undated dashboard figures); treat any single mNAV print as approximate.",
-    "Share price snapshots conflict slightly across sources for Nov 30 (¥173 close per Crypto Times vs ¥176-178 intraday per JapanIR); used the confirmed close price."
+    "mNAV readings conflict across sources: Metaplanet's own analytics page showed enterprise value at ~0.88x BTC holdings value just after midnight on Dec 2, while CoinGecko shows mNAV near 0.65x around Dec 7 — likely reflects the intervening BTC and share-price declines rather than a data error, but the two cannot be compared directly without matching timestamps.",
+    "BTC holdings figures (44,000 BTC) cited in most reports are as of Sep 30, 2026, and most coverage has not yet been updated to reflect the Dec 1-2 in-kind transfer of 2,100 BTC to Superplanet, creating ambiguity about Metaplanet's current direct holdings versus its look-through economic claim."
   ],
   "updates": [
     {
-      "date": "2026-11-30",
-      "headline": "MSCI exclusion executes; shares fall 25% since announcement",
-      "what_happened": "MSCI's removal of Metaplanet from the Japan Small Cap Index took effect at the close of trading on November 30, 2026, as previously confirmed. Shares closed down 5.5% to ¥173 on more than double the recent average daily volume, and are down roughly 25% since the November 11 announcement, consistent with index-fund selling into the rebalance.",
+      "date": "2026-12-04",
+      "headline": "Metaplanet drops 100K BTC target, may sell 15% of BTC",
+      "what_happened": "Metaplanet revised its investment policy to permit selling up to 15% of its Bitcoin holdings, roughly 6,600 BTC worth about $400 million, with proceeds earmarked for share buybacks when enterprise value trades below BTC holdings value. The company simultaneously abandoned its headline target of 100,000 BTC by year-end 2026 and scrapped the 2027 deadline for reaching 210,000 BTC.",
       "assessment": "negative",
-      "thesis_fit": "Confirms the anticipated negative flow impact from MSCI exclusion materialized as a sharp, volume-driven sell-off, reinforcing passive-fund outflow pressure on the stock independent of BTC fundamentals.",
-      "severity": "digest",
+      "thesis_fit": "Directly weakens the accumulation narrative central to the thesis and introduces a new source of BTC-selling risk, even though the stated intent is to fund buybacks that could be accretive to BTC-per-share if mNAV stays below 1.0x.",
+      "severity": "alert",
       "confidence": "secondary only",
-      "source_url": "https://crypto-times.jp/news-metaplanet-strategy-msci-removal/"
+      "source_url": "https://coinpaprika.com/news/metaplanet-retreats-100000-bitcoin-goal"
     },
     {
-      "date": "2026-11-28",
-      "headline": "US subsidiary Super League adds 8 BTC ahead of Superplanet deal",
-      "what_happened": "Metaplanet's planned U.S. subsidiary, Super League (soon to be renamed Superplanet), purchased 8 more BTC between November 25-28, 2026, bringing its own holdings to 55 BTC. This is separate from and precedes the previously disclosed 2,100 BTC in-kind contribution from Metaplanet that is expected to close in Q4 2026, after which Metaplanet would own roughly 95.7% of the renamed entity.",
+      "date": "2026-12-01",
+      "headline": "Buyback stalls at zero shares despite priority pledge",
+      "what_happened": "Metaplanet's monthly disclosure showed zero shares repurchased between November 13 and November 30, even though management had pledged convertible-bond proceeds as priority buyback funding. Cumulative repurchases remained stuck at 108.7 million shares (54.4% of the 200 million share authorization) while the stock fell roughly 24% over the same window.",
+      "assessment": "negative",
+      "thesis_fit": "A key thesis checklist item is buybacks actually executed below 1.0x mNAV, not merely authorized; a two-week pause right after the funding pledge, during a period management's own tools showed sub-1.0x valuation, is a red flag on execution discipline.",
+      "severity": "alert",
+      "confidence": "secondary only",
+      "source_url": "https://en.coinotag.com/metaplanet-zero-share-buyback-november"
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "Superplanet closes Nasdaq listing with large warrant grant",
+      "what_happened": "On December 1, 2026, Super League Enterprise completed a strategic investment from Metaplanet Holdings, which contributed 2,100 BTC and $2.5 million cash, and the company was renamed Superplanet, beginning Nasdaq trading as SUPA on December 3. Metaplanet holds approximately 92.2% economic interest and received warrants for up to 381 million Superplanet shares (strikes $3.00-$33.50) plus preferred-stock subscription rights capped at $210 million.",
       "assessment": "neutral",
-      "thesis_fit": "Small, incremental BTC accumulation by the pre-closing US subsidiary signals the Superplanet transaction is progressing on schedule but does not change near-term BTC-per-share economics at the parent level, where no new BTC purchases have been confirmed since September 30.",
+      "thesis_fit": "Creates a new US capital-raising vehicle and optionality for Metaplanet without directly diluting Metaplanet (TSE: 3350) shareholders, but adds structural complexity and moves 2,100 BTC off the parent's direct balance sheet into a subsidiary with its own minority shareholders and large warrant overhang.",
+      "severity": "digest",
+      "confidence": "primary source",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926038615/slgg20261113d_8k.htm"
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "Metaplanet stops disclosing individual BTC wallet addresses",
+      "what_happened": "Metaplanet stopped publishing individual Bitcoin wallet addresses starting December 1, 2026, citing security concerns, a change in long-standing on-chain transparency practice.",
+      "assessment": "negative",
+      "thesis_fit": "Reduces the independent, on-chain verifiability of BTC holdings that investors previously used to cross-check company disclosures, a modest governance/transparency setback.",
       "severity": "digest",
       "confidence": "secondary only",
-      "source_url": "https://cryptobriefing.com/metaplanet-super-league-buys-8-bitcoin/"
+      "source_url": "https://coinpaprika.com/news/metaplanet-retreats-100000-bitcoin-goal"
     }
   ]
 }

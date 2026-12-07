@@ -3,50 +3,71 @@
   "name": "Strategy",
   "ticker": "MSTR",
   "dashboard_url": "https://hashen-finance.onrender.com/dashboard/mstr/",
-  "generated_at": "2026-11-30T20:21:04.603356+00:00",
+  "generated_at": "2026-12-07T20:53:30.313567+00:00",
   "lookback_days": 8,
   "snapshot": {
-    "holdings": "852,500 BTC (aggregate purchase price $64.30B, avg cost $75,424/BTC)",
-    "share_price": 79.03,
-    "mnav": 0.95,
-    "as_of": "2026-11-30"
+    "holdings": "853,000 BTC (acquisition cost ~$64.32B, avg $75,409/BTC)",
+    "share_price": 64.36,
+    "mnav": null,
+    "as_of": "2026-12-07"
   },
   "overall_verdict": "negative",
-  "email_summary": "Strategy bought 1,195 BTC but spent 3x more buying back STRC as MSCI index removal and sub-1.0x mNAV hit the stock.",
-  "bottom_line": "Strategy resumed larger BTC accumulation (1,195 BTC, its biggest weekly buy since September) but preferred-stock buybacks continue to dominate capital allocation over BTC purchases, and today's MSCI index exit plus a sub-1.0x mNAV keep near-term technical and sentiment pressure elevated. Financing mix (mostly cash, modest ATM dilution) is reasonably BTC-per-share friendly this week, but the broader trend of prioritizing preferred defense over accumulation remains unchanged.",
+  "email_summary": "NSA quantum-crypto warning crashed BTC and briefly pushed MSTR's mNAV below 1.0x, while this week's financing shifted almost entirely to defending STRC rather than buying BTC.",
+  "bottom_line": "The quantum-security scare broke Strategy's equity-issuance flywheel for the first time, with mNAV dipping under 1.0x and the company redirecting 92% of a $319.7M raise to prop up STRC instead of accumulating BTC. Saylor kept buying (500 BTC at a 2-year-low price) and continues to resist selling, but BTC per share growth has slowed sharply as the credit stack now absorbs most new capital.",
   "source_conflicts": [
-    "mNAV readings diverge sharply across sources: TradingView cites ~0.95x basic pre-market on Nov 30, a separate tracker cites 0.69x basic / 0.97x enterprise as of Nov 23, while a company dashboard snapshot from August showed 1.06x — methodologies and dates are not consistent, so treat any single mNAV figure with caution."
+    "mNAV estimates diverge sharply across sources this week: one tracker cites Strategy's own dashboard near 1.03x, another calculates 'basic' mNAV (market cap/gross BTC value) at 0.68x, and Bloomberg-sourced reporting says the metric breached 1.0x for the first time in late November — these reflect different methodologies (gross vs. net-of-liabilities) rather than a single agreed figure.",
+    "Average BTC acquisition cost is cited as $75,409, $75,446, and $75,400 across different outlets for the same holdings — likely rounding differences, not a material discrepancy."
   ],
   "updates": [
     {
-      "date": "2026-11-30",
-      "headline": "Strategy buys 1,195 BTC, largest weekly buy since Sept",
-      "what_happened": "Strategy's Nov 30 8-K disclosed the purchase of 1,195 BTC between Nov 23-29 for $71.5 million (avg $59,842/coin), lifting total holdings to 852,500 BTC at an aggregate cost of $64.30 billion ($75,424/coin average). The buy was funded mostly by cash ($48.7M) with the remainder ($22.8M) from selling 254,144 MSTR shares via the ATM, while the company simultaneously spent $227.1 million repurchasing 2,316,243 STRC preferred shares.",
-      "assessment": "neutral",
-      "thesis_fit": "BTC per diluted share likely rose modestly since the buy was majority cash-funded with only minor ATM dilution, but the 3x-larger STRC buyback versus BTC spend continues the multi-week pattern of prioritizing preferred-stock support over accumulation.",
-      "severity": "digest",
-      "confidence": "primary source",
-      "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm"
-    },
-    {
-      "date": "2026-11-30",
-      "headline": "MSCI removes MSTR from indexes, forced selling begins",
-      "what_happened": "MSCI's previously announced deletion of Strategy from its USA and World indexes took effect at today's close, with analysts estimating roughly 13 million MSTR shares (worth $1-1.6 billion) held by passive index funds would need to be sold. The stock traded lower into the close amid the technical selling pressure layered on top of an ongoing crypto selloff.",
+      "date": "2026-12-03",
+      "headline": "NSA quantum-crypto warning crashes BTC, MSTR falls ~19%",
+      "what_happened": "A joint NSA/tech-industry warning urging migration to post-quantum cryptography triggered a sharp bitcoin selloff toward the low-$50,000s and then below $49,000, with MSTR shares falling as much as 19-20% intraday. Strategy's mNAV reportedly fell below 1.0x for the first time, a threshold at which new share issuance begins diluting rather than growing BTC per share.",
       "assessment": "negative",
-      "thesis_fit": "Loss of index inclusion removes a structural source of passive buying and adds near-term technical selling pressure independent of BTC fundamentals, weighing on the mNAV multiple.",
+      "thesis_fit": "A sub-1.0x mNAV breaks the core financing engine of the thesis (issuing stock above BTC NAV to grow BTC/share), and introduces a new recurring risk factor (quantum fears) that did not exist in the checklist before.",
       "severity": "alert",
       "confidence": "secondary only",
-      "source_url": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662"
+      "source_url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"
     },
     {
-      "date": "2026-11-23",
-      "headline": "Monness Crespi cuts MSTR target to $59, keeps Sell",
-      "what_happened": "Monness Crespi Hardt analyst Gus Gala lowered his price target on MSTR to $59 from $65 while maintaining a Sell rating, citing bitcoin premium concerns; the firm had downgraded the stock from Neutral to Sell on Nov. 18 on dilution-risk concerns.",
-      "assessment": "negative",
-      "thesis_fit": "A sell-side analyst explicitly flags that equity dilution to fund preferred buybacks/dividends, rather than BTC accumulation, is eroding the premium investors assign to Strategy's BTC-per-share growth story.",
+      "date": "2026-12-03",
+      "headline": "Saylor dismisses quantum threat, rules out coin freeze",
+      "what_happened": "Michael Saylor said Bitcoin's existing cryptography remains secure, that no protocol change is needed today, and that he does not endorse any proposal to freeze existing coins, while backing a long-term, optional transition to post-quantum signatures. He reiterated that no practical AI or quantum attack on Bitcoin has been publicly demonstrated.",
+      "assessment": "neutral",
+      "thesis_fit": "Management is publicly defending BTC's security model rather than changing strategy, which is reassuring for custody/accounting integrity but does not resolve the market's quantum-driven repricing of BTC collateral.",
       "severity": "digest",
       "confidence": "secondary only",
-      "source_url": "https://www.gurufocus.com/news/9230399/msci-to-drop-strategy-mstr-from-indexes-analyst-sees-forced-selling"
+      "source_url": "https://coinmarketcap.com/academy/article/saylor-bitcoin-quantum-secure-strategy-23b-loss"
+    },
+    {
+      "date": "2026-12-07",
+      "headline": "Strategy buys 500 BTC at cheapest price since 2024",
+      "what_happened": "Per an 8-K filed December 7, Strategy acquired 500 BTC for $24.1 million at an average price of $48,270 between Nov. 30 and Dec. 6, lifting total holdings to 853,000 BTC at an average cost of $75,409. The purchase was Strategy's smallest weekly buy since resuming purchases in November and its lowest entry price since 2024.",
+      "assessment": "neutral",
+      "thesis_fit": "Continued accumulation even at steep unrealized losses signals management conviction, but the shrinking purchase size shows financing capacity for BTC growth is constrained.",
+      "severity": "digest",
+      "confidence": "primary source",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm"
+    },
+    {
+      "date": "2026-12-07",
+      "headline": "92% of new stock-sale proceeds funded STRC buyback, not BTC",
+      "what_happened": "Strategy sold 4.37 million MSTR shares for $319.7 million net proceeds, then allocated $292.7 million (92%) to repurchase 3,033,157 shares of STRC preferred stock, with only $24.1 million (7.5%) going to the BTC purchase and the remainder added to cash. $600.6 million remains available under the $4 billion digital-credit repurchase authorization.",
+      "assessment": "negative",
+      "thesis_fit": "Diverting the large majority of new capital to defend a sliding preferred instrument rather than to grow BTC per share is a direct deviation from the core 'BTC-per-share growth' checklist item, even though it may be prudent credit-stack management given STRC's price stress.",
+      "severity": "alert",
+      "confidence": "primary source",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm"
+    },
+    {
+      "date": "2026-12-05",
+      "headline": "STRC preferred slides to multi-month low amid BTC rout",
+      "what_happened": "Strategy's STRC perpetual preferred fell to a roughly four-month low as bitcoin's price crash drove unrealized losses on the BTC treasury to an estimated $23 billion, pressuring the trading price of Strategy's credit-stack instruments below their stated amount.",
+      "assessment": "negative",
+      "thesis_fit": "Deteriorating STRC pricing raises the effective cost of Strategy's preferred financing and is the direct reason the company is redirecting capital from BTC purchases into buybacks.",
+      "severity": "digest",
+      "confidence": "secondary only",
+      "source_url": "https://coingape.com/markets/mstr-stock-outlook-as-strc-hits-4-month-low-amid-strategys-23b-unrealized-loss-on-bitcoin/"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:21:04.603477+00:00",
+  "generated_at": "2026-12-07T20:53:30.313696+00:00",
   "lookback_days": 8,
   "reports": [
     {
@@ -7,50 +7,71 @@
       "name": "Strategy",
       "ticker": "MSTR",
       "dashboard_url": "https://hashen-finance.onrender.com/dashboard/mstr/",
-      "generated_at": "2026-11-30T20:21:04.603356+00:00",
+      "generated_at": "2026-12-07T20:53:30.313567+00:00",
       "lookback_days": 8,
       "snapshot": {
-        "holdings": "852,500 BTC (aggregate purchase price $64.30B, avg cost $75,424/BTC)",
-        "share_price": 79.03,
-        "mnav": 0.95,
-        "as_of": "2026-11-30"
+        "holdings": "853,000 BTC (acquisition cost ~$64.32B, avg $75,409/BTC)",
+        "share_price": 64.36,
+        "mnav": null,
+        "as_of": "2026-12-07"
       },
       "overall_verdict": "negative",
-      "email_summary": "Strategy bought 1,195 BTC but spent 3x more buying back STRC as MSCI index removal and sub-1.0x mNAV hit the stock.",
-      "bottom_line": "Strategy resumed larger BTC accumulation (1,195 BTC, its biggest weekly buy since September) but preferred-stock buybacks continue to dominate capital allocation over BTC purchases, and today's MSCI index exit plus a sub-1.0x mNAV keep near-term technical and sentiment pressure elevated. Financing mix (mostly cash, modest ATM dilution) is reasonably BTC-per-share friendly this week, but the broader trend of prioritizing preferred defense over accumulation remains unchanged.",
+      "email_summary": "NSA quantum-crypto warning crashed BTC and briefly pushed MSTR's mNAV below 1.0x, while this week's financing shifted almost entirely to defending STRC rather than buying BTC.",
+      "bottom_line": "The quantum-security scare broke Strategy's equity-issuance flywheel for the first time, with mNAV dipping under 1.0x and the company redirecting 92% of a $319.7M raise to prop up STRC instead of accumulating BTC. Saylor kept buying (500 BTC at a 2-year-low price) and continues to resist selling, but BTC per share growth has slowed sharply as the credit stack now absorbs most new capital.",
       "source_conflicts": [
-        "mNAV readings diverge sharply across sources: TradingView cites ~0.95x basic pre-market on Nov 30, a separate tracker cites 0.69x basic / 0.97x enterprise as of Nov 23, while a company dashboard snapshot from August showed 1.06x — methodologies and dates are not consistent, so treat any single mNAV figure with caution."
+        "mNAV estimates diverge sharply across sources this week: one tracker cites Strategy's own dashboard near 1.03x, another calculates 'basic' mNAV (market cap/gross BTC value) at 0.68x, and Bloomberg-sourced reporting says the metric breached 1.0x for the first time in late November — these reflect different methodologies (gross vs. net-of-liabilities) rather than a single agreed figure.",
+        "Average BTC acquisition cost is cited as $75,409, $75,446, and $75,400 across different outlets for the same holdings — likely rounding differences, not a material discrepancy."
       ],
       "updates": [
         {
-          "date": "2026-11-30",
-          "headline": "Strategy buys 1,195 BTC, largest weekly buy since Sept",
-          "what_happened": "Strategy's Nov 30 8-K disclosed the purchase of 1,195 BTC between Nov 23-29 for $71.5 million (avg $59,842/coin), lifting total holdings to 852,500 BTC at an aggregate cost of $64.30 billion ($75,424/coin average). The buy was funded mostly by cash ($48.7M) with the remainder ($22.8M) from selling 254,144 MSTR shares via the ATM, while the company simultaneously spent $227.1 million repurchasing 2,316,243 STRC preferred shares.",
-          "assessment": "neutral",
-          "thesis_fit": "BTC per diluted share likely rose modestly since the buy was majority cash-funded with only minor ATM dilution, but the 3x-larger STRC buyback versus BTC spend continues the multi-week pattern of prioritizing preferred-stock support over accumulation.",
-          "severity": "digest",
-          "confidence": "primary source",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm"
-        },
-        {
-          "date": "2026-11-30",
-          "headline": "MSCI removes MSTR from indexes, forced selling begins",
-          "what_happened": "MSCI's previously announced deletion of Strategy from its USA and World indexes took effect at today's close, with analysts estimating roughly 13 million MSTR shares (worth $1-1.6 billion) held by passive index funds would need to be sold. The stock traded lower into the close amid the technical selling pressure layered on top of an ongoing crypto selloff.",
+          "date": "2026-12-03",
+          "headline": "NSA quantum-crypto warning crashes BTC, MSTR falls ~19%",
+          "what_happened": "A joint NSA/tech-industry warning urging migration to post-quantum cryptography triggered a sharp bitcoin selloff toward the low-$50,000s and then below $49,000, with MSTR shares falling as much as 19-20% intraday. Strategy's mNAV reportedly fell below 1.0x for the first time, a threshold at which new share issuance begins diluting rather than growing BTC per share.",
           "assessment": "negative",
-          "thesis_fit": "Loss of index inclusion removes a structural source of passive buying and adds near-term technical selling pressure independent of BTC fundamentals, weighing on the mNAV multiple.",
+          "thesis_fit": "A sub-1.0x mNAV breaks the core financing engine of the thesis (issuing stock above BTC NAV to grow BTC/share), and introduces a new recurring risk factor (quantum fears) that did not exist in the checklist before.",
           "severity": "alert",
           "confidence": "secondary only",
-          "source_url": "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662"
+          "source_url": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"
         },
         {
-          "date": "2026-11-23",
-          "headline": "Monness Crespi cuts MSTR target to $59, keeps Sell",
-          "what_happened": "Monness Crespi Hardt analyst Gus Gala lowered his price target on MSTR to $59 from $65 while maintaining a Sell rating, citing bitcoin premium concerns; the firm had downgraded the stock from Neutral to Sell on Nov. 18 on dilution-risk concerns.",
-          "assessment": "negative",
-          "thesis_fit": "A sell-side analyst explicitly flags that equity dilution to fund preferred buybacks/dividends, rather than BTC accumulation, is eroding the premium investors assign to Strategy's BTC-per-share growth story.",
+          "date": "2026-12-03",
+          "headline": "Saylor dismisses quantum threat, rules out coin freeze",
+          "what_happened": "Michael Saylor said Bitcoin's existing cryptography remains secure, that no protocol change is needed today, and that he does not endorse any proposal to freeze existing coins, while backing a long-term, optional transition to post-quantum signatures. He reiterated that no practical AI or quantum attack on Bitcoin has been publicly demonstrated.",
+          "assessment": "neutral",
+          "thesis_fit": "Management is publicly defending BTC's security model rather than changing strategy, which is reassuring for custody/accounting integrity but does not resolve the market's quantum-driven repricing of BTC collateral.",
           "severity": "digest",
           "confidence": "secondary only",
-          "source_url": "https://www.gurufocus.com/news/9230399/msci-to-drop-strategy-mstr-from-indexes-analyst-sees-forced-selling"
+          "source_url": "https://coinmarketcap.com/academy/article/saylor-bitcoin-quantum-secure-strategy-23b-loss"
+        },
+        {
+          "date": "2026-12-07",
+          "headline": "Strategy buys 500 BTC at cheapest price since 2024",
+          "what_happened": "Per an 8-K filed December 7, Strategy acquired 500 BTC for $24.1 million at an average price of $48,270 between Nov. 30 and Dec. 6, lifting total holdings to 853,000 BTC at an average cost of $75,409. The purchase was Strategy's smallest weekly buy since resuming purchases in November and its lowest entry price since 2024.",
+          "assessment": "neutral",
+          "thesis_fit": "Continued accumulation even at steep unrealized losses signals management conviction, but the shrinking purchase size shows financing capacity for BTC growth is constrained.",
+          "severity": "digest",
+          "confidence": "primary source",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm"
+        },
+        {
+          "date": "2026-12-07",
+          "headline": "92% of new stock-sale proceeds funded STRC buyback, not BTC",
+          "what_happened": "Strategy sold 4.37 million MSTR shares for $319.7 million net proceeds, then allocated $292.7 million (92%) to repurchase 3,033,157 shares of STRC preferred stock, with only $24.1 million (7.5%) going to the BTC purchase and the remainder added to cash. $600.6 million remains available under the $4 billion digital-credit repurchase authorization.",
+          "assessment": "negative",
+          "thesis_fit": "Diverting the large majority of new capital to defend a sliding preferred instrument rather than to grow BTC per share is a direct deviation from the core 'BTC-per-share growth' checklist item, even though it may be prudent credit-stack management given STRC's price stress.",
+          "severity": "alert",
+          "confidence": "primary source",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526488929/mstr-20261207.htm"
+        },
+        {
+          "date": "2026-12-05",
+          "headline": "STRC preferred slides to multi-month low amid BTC rout",
+          "what_happened": "Strategy's STRC perpetual preferred fell to a roughly four-month low as bitcoin's price crash drove unrealized losses on the BTC treasury to an estimated $23 billion, pressuring the trading price of Strategy's credit-stack instruments below their stated amount.",
+          "assessment": "negative",
+          "thesis_fit": "Deteriorating STRC pricing raises the effective cost of Strategy's preferred financing and is the direct reason the company is redirecting capital from BTC purchases into buybacks.",
+          "severity": "digest",
+          "confidence": "secondary only",
+          "source_url": "https://coingape.com/markets/mstr-stock-outlook-as-strc-hits-4-month-low-amid-strategys-23b-unrealized-loss-on-bitcoin/"
         }
       ]
     },
@@ -59,41 +80,61 @@
       "name": "Metaplanet",
       "ticker": "3350.T / MTPLF / DN3.F",
       "dashboard_url": "https://hashen-finance.onrender.com/dashboard/stocks/treasury/metaplanet/",
-      "generated_at": "2026-11-30T20:21:04.603382+00:00",
+      "generated_at": "2026-12-07T20:53:30.313608+00:00",
       "lookback_days": 8,
       "snapshot": {
-        "holdings": "44,000 BTC (as of Sept 30, 2026; no new parent-company purchases confirmed since then)",
-        "share_price": 173.0,
-        "mnav": 0.51,
-        "as_of": "2026-11-30"
+        "holdings": "44,000 BTC as of Sep 30, 2026 (pre-transfer basis); Metaplanet also holds ~92.2% economic interest in US subsidiary Superplanet's 2,155 BTC after a 2,100 BTC in-kind contribution on Dec 1-2",
+        "share_price": 127.0,
+        "mnav": 0.65,
+        "as_of": "2026-12-07"
       },
       "overall_verdict": "negative",
-      "email_summary": "MSCI exclusion hit Metaplanet with a 25% price decline and heavy index-driven selling into Nov 30 close.",
-      "bottom_line": "The MSCI Japan Small Cap deletion materialized as expected on Nov 30 with a confirmed sell-off (25% drawdown since the Nov 11 announcement, 2.6x average volume on exclusion day), while the parent company remains in capital-preservation mode with no new BTC purchases since September and the buyback program apparently paused since mid-November. The only incremental positive is continued small BTC accumulation by the Super League/Superplanet US subsidiary ahead of the pending 2,100 BTC contribution, which does not change the near-term dilution/flow picture for 3350.T shareholders.",
+      "email_summary": "Metaplanet scrapped its 100K BTC target, opened the door to selling 15% of its Bitcoin, and bought back zero shares in late November despite a pledge, while shares hit a new YTD low.",
+      "bottom_line": "This week brought a cluster of thesis-negative signals: management abandoned its flagship accumulation target, authorized BTC sales to fund buybacks, yet failed to actually execute any repurchases for over two weeks even as mNAV traded below 1.0x. The Nasdaq listing of US subsidiary Superplanet adds a new capital vehicle but also complexity, large warrant overhang, and reduced wallet transparency, while the stock fell to a fresh year-to-date low on mounting unrealized BTC losses.",
       "source_conflicts": [
-        "mNAV estimates vary across sources from 0.49x to 0.55x depending on the reporting date (Nov 12 vs Nov 20 vs undated dashboard figures); treat any single mNAV print as approximate.",
-        "Share price snapshots conflict slightly across sources for Nov 30 (¥173 close per Crypto Times vs ¥176-178 intraday per JapanIR); used the confirmed close price."
+        "mNAV readings conflict across sources: Metaplanet's own analytics page showed enterprise value at ~0.88x BTC holdings value just after midnight on Dec 2, while CoinGecko shows mNAV near 0.65x around Dec 7 — likely reflects the intervening BTC and share-price declines rather than a data error, but the two cannot be compared directly without matching timestamps.",
+        "BTC holdings figures (44,000 BTC) cited in most reports are as of Sep 30, 2026, and most coverage has not yet been updated to reflect the Dec 1-2 in-kind transfer of 2,100 BTC to Superplanet, creating ambiguity about Metaplanet's current direct holdings versus its look-through economic claim."
       ],
       "updates": [
         {
-          "date": "2026-11-30",
-          "headline": "MSCI exclusion executes; shares fall 25% since announcement",
-          "what_happened": "MSCI's removal of Metaplanet from the Japan Small Cap Index took effect at the close of trading on November 30, 2026, as previously confirmed. Shares closed down 5.5% to ¥173 on more than double the recent average daily volume, and are down roughly 25% since the November 11 announcement, consistent with index-fund selling into the rebalance.",
+          "date": "2026-12-04",
+          "headline": "Metaplanet drops 100K BTC target, may sell 15% of BTC",
+          "what_happened": "Metaplanet revised its investment policy to permit selling up to 15% of its Bitcoin holdings, roughly 6,600 BTC worth about $400 million, with proceeds earmarked for share buybacks when enterprise value trades below BTC holdings value. The company simultaneously abandoned its headline target of 100,000 BTC by year-end 2026 and scrapped the 2027 deadline for reaching 210,000 BTC.",
           "assessment": "negative",
-          "thesis_fit": "Confirms the anticipated negative flow impact from MSCI exclusion materialized as a sharp, volume-driven sell-off, reinforcing passive-fund outflow pressure on the stock independent of BTC fundamentals.",
-          "severity": "digest",
+          "thesis_fit": "Directly weakens the accumulation narrative central to the thesis and introduces a new source of BTC-selling risk, even though the stated intent is to fund buybacks that could be accretive to BTC-per-share if mNAV stays below 1.0x.",
+          "severity": "alert",
           "confidence": "secondary only",
-          "source_url": "https://crypto-times.jp/news-metaplanet-strategy-msci-removal/"
+          "source_url": "https://coinpaprika.com/news/metaplanet-retreats-100000-bitcoin-goal"
         },
         {
-          "date": "2026-11-28",
-          "headline": "US subsidiary Super League adds 8 BTC ahead of Superplanet deal",
-          "what_happened": "Metaplanet's planned U.S. subsidiary, Super League (soon to be renamed Superplanet), purchased 8 more BTC between November 25-28, 2026, bringing its own holdings to 55 BTC. This is separate from and precedes the previously disclosed 2,100 BTC in-kind contribution from Metaplanet that is expected to close in Q4 2026, after which Metaplanet would own roughly 95.7% of the renamed entity.",
+          "date": "2026-12-01",
+          "headline": "Buyback stalls at zero shares despite priority pledge",
+          "what_happened": "Metaplanet's monthly disclosure showed zero shares repurchased between November 13 and November 30, even though management had pledged convertible-bond proceeds as priority buyback funding. Cumulative repurchases remained stuck at 108.7 million shares (54.4% of the 200 million share authorization) while the stock fell roughly 24% over the same window.",
+          "assessment": "negative",
+          "thesis_fit": "A key thesis checklist item is buybacks actually executed below 1.0x mNAV, not merely authorized; a two-week pause right after the funding pledge, during a period management's own tools showed sub-1.0x valuation, is a red flag on execution discipline.",
+          "severity": "alert",
+          "confidence": "secondary only",
+          "source_url": "https://en.coinotag.com/metaplanet-zero-share-buyback-november"
+        },
+        {
+          "date": "2026-12-01",
+          "headline": "Superplanet closes Nasdaq listing with large warrant grant",
+          "what_happened": "On December 1, 2026, Super League Enterprise completed a strategic investment from Metaplanet Holdings, which contributed 2,100 BTC and $2.5 million cash, and the company was renamed Superplanet, beginning Nasdaq trading as SUPA on December 3. Metaplanet holds approximately 92.2% economic interest and received warrants for up to 381 million Superplanet shares (strikes $3.00-$33.50) plus preferred-stock subscription rights capped at $210 million.",
           "assessment": "neutral",
-          "thesis_fit": "Small, incremental BTC accumulation by the pre-closing US subsidiary signals the Superplanet transaction is progressing on schedule but does not change near-term BTC-per-share economics at the parent level, where no new BTC purchases have been confirmed since September 30.",
+          "thesis_fit": "Creates a new US capital-raising vehicle and optionality for Metaplanet without directly diluting Metaplanet (TSE: 3350) shareholders, but adds structural complexity and moves 2,100 BTC off the parent's direct balance sheet into a subsidiary with its own minority shareholders and large warrant overhang.",
+          "severity": "digest",
+          "confidence": "primary source",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926038615/slgg20261113d_8k.htm"
+        },
+        {
+          "date": "2026-12-01",
+          "headline": "Metaplanet stops disclosing individual BTC wallet addresses",
+          "what_happened": "Metaplanet stopped publishing individual Bitcoin wallet addresses starting December 1, 2026, citing security concerns, a change in long-standing on-chain transparency practice.",
+          "assessment": "negative",
+          "thesis_fit": "Reduces the independent, on-chain verifiability of BTC holdings that investors previously used to cross-check company disclosures, a modest governance/transparency setback.",
           "severity": "digest",
           "confidence": "secondary only",
-          "source_url": "https://cryptobriefing.com/metaplanet-super-league-buys-8-bitcoin/"
+          "source_url": "https://coinpaprika.com/news/metaplanet-retreats-100000-bitcoin-goal"
         }
       ]
     },
@@ -102,51 +143,51 @@
       "name": "Asset Entities / Strive",
       "ticker": "ASST",
       "dashboard_url": "https://hashen-finance.onrender.com/dashboard/stocks/treasury/asst/",
-      "generated_at": "2026-11-30T20:21:04.603388+00:00",
+      "generated_at": "2026-12-07T20:53:30.313613+00:00",
       "lookback_days": 8,
       "snapshot": {
-        "holdings": "43,452 BTC (as of Nov 27, 2026)",
-        "share_price": 15.12,
-        "mnav": 0.74,
-        "as_of": "2026-11-30"
+        "holdings": "44,210.2 BTC (as of Dec 7, 2026 settlement)",
+        "share_price": 11.7,
+        "mnav": null,
+        "as_of": "2026-12-07"
       },
       "overall_verdict": "neutral",
-      "email_summary": "Strive adds 48 BTC to reach 43,452 BTC but director resigns from board as stock sits near 52-week lows.",
-      "bottom_line": "Strive continues incremental BTC accumulation funded by small ATM share/preferred sales, keeping the treasury story intact but adding further dilution while most of the stack remains underwater. A board resignation (non-adversarial) and shares trading below implied BTC NAV add modest governance and market-trust noise without changing the core thesis.",
+      "email_summary": "Strive became the #2 public Bitcoin holder buying the dip at $44,920/BTC, but filed a share-count correction and shares fell ~30% in five days.",
+      "bottom_line": "Strive's opportunistic bitcoin purchase during Friday's crash reinforces the no-debt, buy-the-dip treasury narrative and vaults it to second-largest public holder, but a same-day 8-K/A correcting a share-count error (10x overstatement) is a modest governance/controls flag. Net effect is roughly neutral: accumulation discipline offsets a filing-accuracy miss, while the stock's sharp decline reflects broader bitcoin/crypto-security volatility rather than a thesis-specific negative.",
       "source_conflicts": [
-        "Market cap figures for ASST vary slightly across sources ($1.92B vs $1.99B) depending on exact intraday timestamp on Nov 30.",
-        "Share price quotes for Nov 30 range from $15.12 to $15.74 intraday across different data providers."
+        "mNAV figures conflict sharply across trackers and dates: TheBlock showed 0.59x as of Nov 30 at $10.35/share, while other trackers (Galaxy Mind, bitcoinquant) show figures from 0.75x to 1.15x from different, older snapshot dates — none post-date the Dec 5 Friday crash, so no reliable current mNAV is available.",
+        "Analyst consensus price target figures differ by source: stockanalysis.com cites $40.60 (5 analysts) while MarketBeat cites $32.80 consensus (7 analysts) in the same week."
       ],
       "updates": [
         {
-          "date": "2026-11-30",
-          "headline": "Strive buys 48 BTC, holdings reach 43,452 BTC",
-          "what_happened": "Strive filed an 8-K disclosing it purchased 48 bitcoin between November 21 and 29 at an average cost of roughly $62,257 per coin, including fees, lifting total holdings from 43,404 to 43,452 BTC. The purchase was funded by small at-the-market sales of 365,526 Class A shares for $5.5 million and 32,801 SATS preferred shares for $3 million, while cash slipped slightly to $461.8 million.",
-          "assessment": "neutral",
-          "thesis_fit": "Continued accumulation keeps the Bitcoin-per-share growth story alive, but the purchase price is well above current spot (~$59,500), meaning this tranche is immediately underwater, pressuring the NAV narrative.",
-          "severity": "digest",
+          "date": "2026-12-07",
+          "headline": "Strive buys dip, becomes 2nd-largest public BTC holder",
+          "what_happened": "Strive disclosed in an 8-K that it purchased 90 BTC at ~$51,050 average between Nov 28-Dec 6, then bought an additional 667.85 BTC for about $30.0 million at $44,920 per coin after Friday's crypto crash. Once settled, total holdings reached 44,210.2 BTC, which the company said makes it the world's second-largest publicly traded corporate bitcoin holder after Strategy.",
+          "assessment": "positive",
+          "thesis_fit": "Opportunistic buying at the lowest disclosed price since 2025 and a new holdings milestone supports the durable Bitcoin-per-share accumulation story central to the thesis.",
+          "severity": "alert",
           "confidence": "primary source",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026076123"
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1920406/000162828026077537/asst-20261207.htm"
         },
         {
-          "date": "2026-11-30",
-          "headline": "Director Arshia Sarkhani resigns from Strive board",
-          "what_happened": "Strive disclosed that CMO and director Arshia Sarkhani notified the company on November 27 of his resignation from the board effective November 30, to focus on his executive duties; the board will shrink from 10 to 9 members without replacing the seat. The company stated the departure was not due to any disagreement over operations, policies, or practices, and framed it as part of an effort to increase the proportion of independent directors.",
-          "assessment": "neutral",
-          "thesis_fit": "A board governance change at a non-adversarial exec-level seat is a minor structural shift; framing around increasing board independence could be mildly positive for governance credibility, but any board departure during a dilution-heavy, underwater-treasury period warrants continued monitoring.",
+          "date": "2026-12-07",
+          "headline": "8-K/A corrects ATM share count by 10x error",
+          "what_happened": "Strive filed a Form 8-K/A same-day amendment correcting its original 8-K, which had misstated Class A shares sold under its at-the-market program for Nov 27-Dec 4 as 2,421,749 when the actual figure was 157,300 shares (gross proceeds unchanged at $2.422 million). The amendment also confirmed settlement of the 667.85 BTC purchase.",
+          "assessment": "negative",
+          "thesis_fit": "A material reporting error in dilution-relevant ATM disclosure, even if quickly corrected, is a minor red flag for internal-control quality that the checklist specifically monitors.",
           "severity": "digest",
           "confidence": "primary source",
-          "source_url": "https://secwatch.observer/filing/0001628280-26-076123"
+          "source_url": "https://www.sec.gov/Archives/edgar/data/0001920406/000162828026077662/asst-20261207.htm"
         },
         {
-          "date": "2026-11-23",
-          "headline": "Strive bought no BTC Nov 13-20, holdings flat at 43,404",
-          "what_happened": "A Monday 8-K confirmed Strive purchased no bitcoin and sold no Class A, SATA, or SATS shares via its ATM programs between November 13 and 20, leaving holdings unchanged at 43,404 BTC and cash at $462.4 million.",
+          "date": "2026-12-03",
+          "headline": "ASST shares fall ~20% amid bitcoin, quantum-security selloff",
+          "what_happened": "Strive shares dropped sharply over several sessions (roughly 30% over five trading days) as bitcoin fell toward $48,000-$51,000 amid a broader crypto selloff triggered partly by an NSA advisory urging rapid adoption of post-quantum cryptography. CEO Matt Cole reiterated that Strive carries no debt and said bitcoin could fall to near zero and the company would still survive.",
           "assessment": "neutral",
-          "thesis_fit": "A second pause in buying/ATM issuance within the quarter signals management discipline around not issuing stock or buying BTC at unfavorable prices, consistent with a measured capital-allocation approach, though it also reflects a slowing pace of treasury growth.",
+          "thesis_fit": "Reflects the high-beta, Bitcoin-linked volatility inherent to the thesis rather than a company-specific operational or governance failure.",
           "severity": "digest",
-          "confidence": "primary source",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/0001920406/000162828026075372/asst-20261123.htm"
+          "confidence": "secondary only",
+          "source_url": "https://bitcoinmagazine.com/news/strive-asst-buys-758-bitcoin"
         }
       ]
     },
@@ -155,92 +196,124 @@
       "name": "BitMine Immersion",
       "ticker": "BMNR",
       "dashboard_url": "https://hashen-finance.onrender.com/dashboard/stocks/treasury/bitmine/",
-      "generated_at": "2026-11-30T20:21:04.603394+00:00",
+      "generated_at": "2026-12-07T20:53:30.313617+00:00",
       "lookback_days": 8,
       "snapshot": {
-        "holdings": "6,093,204 ETH (~4.98% of ETH supply), 216 BTC, plus Beast Industries/Eightco/other 'moonshot' stakes; total crypto+cash+moonshots ~$10.9B as of Nov 29, 2026",
-        "share_price": 13.88,
-        "mnav": 0.8,
-        "as_of": "2026-11-30"
+        "holdings": "6,101,827 ETH (~4.99% of ETH supply), 216 BTC, $180M Beast Industries stake, $55M Eightco stake",
+        "share_price": 11.72,
+        "mnav": null,
+        "as_of": "2026-12-07"
       },
-      "overall_verdict": "neutral",
-      "email_summary": "BitMine's weekly 8-K shows ETH treasury growing to 6.09M tokens but cash reserves keep thinning and staked ETH count stays frozen.",
-      "bottom_line": "BitMine continued its unbroken weekly ETH buying streak and pushed holdings to 6.09 million tokens, but shrinking cash reserves and a staked-ETH count that has not moved in five weeks keep raising questions about financing runway and staking execution. Tom Lee's new AI/encryption commentary is narrative color rather than a concrete treasury-policy catalyst.",
-      "source_conflicts": [],
+      "overall_verdict": "negative",
+      "email_summary": "BitMine keeps buying ETH through the crash, but holdings value fell to $9.5B and stock hit new lows near $11.72.",
+      "bottom_line": "BitMine maintained its weekly ETH accumulation discipline and saw a small insider buy from Tom Lee, but a 13% weekly ETH price drop cut total treasury value to $9.5B from $10.9B and staked ETH has been frozen at 5.227M for over a month. The widening-to-persisting discount to NAV (estimates range 0.72x-0.89x across trackers) confirms the capital-markets accretion engine remains shut, leaving buybacks and a token $0.01 dividend as the only visible capital-return levers.",
+      "source_conflicts": [
+        "mNAV/discount-to-NAV estimates conflict across trackers: simplemining.io cites ~0.87x as of Nov 23; tickeron.com cites a 0.77-0.89x range as of Dec 3; bmnrmnavtracker.com shows 0.72x (dated reference unclear); no single authoritative current figure available."
+      ],
       "updates": [
         {
-          "date": "2026-11-30",
-          "headline": "BitMine's weekly 8-K: ETH holdings reach 6.09M tokens",
-          "what_happened": "BitMine's Nov 30 8-K disclosed it bought 7,640 more ETH in the week to Nov 29, lifting its treasury to 6,093,204 ETH (4.98% of supply) valued using a Coinbase reference price of $1,670. Total crypto, cash and 'moonshot' holdings fell to $10.9 billion from $11.1 billion a week earlier as the ETH price dropped, and cash & marketable securities declined further to $374 million, continuing a ten-week downtrend from $714 million in September. Staked ETH remained unchanged at 5,227,037 tokens for the fifth straight week even as total holdings grew, projected to generate roughly $263 million in annualized staking revenue at current scale, down from $285 million two weeks earlier.",
-          "assessment": "neutral",
-          "thesis_fit": "Continued weekly ETH accumulation supports the treasury-growth thesis, but a stagnant staked-ETH count alongside shrinking cash reserves reinforces concerns about financing runway and staking execution pace.",
-          "severity": "digest",
+          "date": "2026-12-07",
+          "headline": "ETH holdings hit 6.10M but treasury value falls to $9.5B",
+          "what_happened": "BitMine's weekly 8-K disclosed it added 8,623 ETH, bringing total holdings to 6,101,827 ETH (4.99% of supply), but total crypto, cash and marketable securities fell to $9.5 billion from $10.9 billion a week earlier as the reference ETH price dropped to $1,451 from $1,670, a roughly 13% weekly decline. Staked ETH remained unchanged at 5,227,037 tokens, the same level reported since early November.",
+          "assessment": "negative",
+          "thesis_fit": "Continued ETH accumulation shows buying discipline, but the sharp value erosion and flat staking totals undercut the ETH-per-share and staking-economics parts of the thesis.",
+          "severity": "alert",
           "confidence": "primary source",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/0001829311/000149315226054588/ex99-1.htm"
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226055522/ex99-1.htm"
         },
         {
-          "date": "2026-11-30",
-          "headline": "Tom Lee ties ETH buying to AI encryption-crack fears",
-          "what_happened": "In the same release, Chairman Tom Lee linked the week's ETH purchase to growing concern that advances in agentic AI could threaten standard encryption (citing chatter that 2048-bit RSA may have been compromised), arguing this will push institutions toward blockchain-based settlement. The commentary accompanied the routine weekly holdings disclosure rather than any new financing or treasury-policy action.",
+          "date": "2026-12-07",
+          "headline": "Tom Lee ties crypto selloff to post-quantum crypto warning",
+          "what_happened": "In the weekly Chairman's message, Tom Lee linked the broader crypto selloff to a December 2 joint statement from major tech firms including Amazon, Anthropic, Apple, Google, Meta, Microsoft, OpenAI and Oracle urging a shift to post-quantum cryptography. Lee characterized the market reaction as a \"fire, ready, aim\" overreaction and continued buying ETH through the dip.",
           "assessment": "neutral",
-          "thesis_fit": "Narrative-driven commentary with no concrete treasury-policy or financing implication; watch for whether it is followed by actual institutional MAVAN adoption rather than remaining promotional framing.",
+          "thesis_fit": "Management's narrative framing of the selloff is a qualitative data point on governance and communication discipline but does not change treasury fundamentals.",
           "severity": "digest",
           "confidence": "primary source",
-          "source_url": "https://www.sec.gov/Archives/edgar/data/0001829311/000149315226054588/ex99-1.htm"
+          "source_url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226055522/ex99-1.htm"
+        },
+        {
+          "date": "2026-12-01",
+          "headline": "Tom Lee makes first open-market BMNR purchase in months",
+          "what_happened": "Insider filings show Tom Lee bought 6,944 BMNR shares at a weighted average price of $14.24 (~$98,880 total) on December 1, his first open-market personal purchase in roughly 16 months, as the stock traded near multi-month lows amid the ETH slump.",
+          "assessment": "positive",
+          "thesis_fit": "A rare personal insider buy signals management confidence at depressed prices, a modest offset to governance concerns around dilution and staking transparency.",
+          "severity": "digest",
+          "confidence": "secondary only",
+          "source_url": "https://news.bitcoin.com/featured/tom-lee-doubles-down-bitmine-stock-eth-slump-deepens/"
+        },
+        {
+          "date": "2026-11-25",
+          "headline": "Board declares $0.01 per share cash dividend",
+          "what_happened": "BitMine's Board declared a $0.01 per share cash dividend on common stock, payable December 29, 2026 to holders of record as of December 8, 2026.",
+          "assessment": "neutral",
+          "thesis_fit": "A token capital return amid a persistent NAV discount is a minor positive for capital discipline but is too small to materially affect the ETH-accumulation thesis.",
+          "severity": "digest",
+          "confidence": "primary source",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/0001829311/000149315226054131/ex99-1.htm"
+        },
+        {
+          "date": "2026-12-03",
+          "headline": "mNAV discount persists as ETH and BMNR both slide",
+          "what_happened": "Multiple trackers show BMNR continuing to trade at a discount to its ETH net asset value, with estimates ranging roughly 0.72x-0.89x depending on source and date, down from premium levels seen earlier in 2026. One analysis noted BMNR fell 34% in 30 days as ETH weakened from above $2,200 to around $1,660 over the period.",
+          "assessment": "negative",
+          "thesis_fit": "A sustained sub-1.0x mNAV closes the accretive at-the-market issuance channel that previously funded ETH accumulation, forcing reliance on buybacks instead of growth-funding share sales.",
+          "severity": "digest",
+          "confidence": "secondary only",
+          "source_url": "https://tickeron.com/blogs/bitmine-immersion-technologies-bmnr-falls-34-in-30-days-as-ethereum-weakens-53057/"
         }
       ]
     }
   ],
   "sector": {
-    "bottom_line": "Deleveraging deepened sector-wide this week: record Bitcoin ETF outflows, a Trump-linked crypto lending pool nearly froze, and MSCI's exclusion of Strategy/Metaplanet/Yellow Cake went into force, all while Senate Democrats escalated pressure on the SEC's crypto deregulation agenda ahead of a near-certain December Fed hike.",
+    "bottom_line": "An NSA post-quantum cryptography advisory triggered a two-year-low Bitcoin crash with record derivatives liquidations and the second-largest weekly spot ETF outflow on record, splitting bitcoin treasury companies between continued accumulation and defensive deleveraging just as the SEC's crypto custody comment window closed and the Fed heads into its Dec 8-9 meeting.",
     "updates": [
       {
-        "date": "2026-11-30",
-        "headline": "Trump-backed WLFI lending pool nearly runs dry",
-        "what_happened": "A Dolomite USD1 lending pool tied to Trump-family-backed World Liberty Financial, holding about $105 million in deposits, saw available liquidity collapse from $39.2 million to as little as 22 cents after WLFI's token price fell more than 50% over the weekend. World Liberty sold treasury-held ETH and mETH, closed one of three Dolomite lending positions, and consolidated collateral to cut liquidation risk, while the USD1 stablecoin briefly slipped to 94 cents before recovering.",
+        "date": "2026-12-02",
+        "headline": "NSA advisory on quantum risk triggers crypto-wide selloff",
+        "what_happened": "On December 2, 2026 the NSA issued Cybersecurity Advisory PP-26-4956 urging owners of National Security Systems to immediately accelerate migration to post-quantum cryptography, citing AI-driven advances and 'harvest now, decrypt later' risks; the advisory did not name Bitcoin or identify any proven exploit. Markets nonetheless reacted sharply: Bitcoin fell as much as 21% in roughly 36 hours to around $41,679, and total crypto market capitalization shrank by an estimated $100-200 billion.",
+        "assessment": "negative",
+        "severity": "alert",
+        "confidence": "primary source",
+        "source_url": "https://wisevoter.com/world/us/2026/12/06/nsa-advisory-post-quantum-cryptography-migration"
+      },
+      {
+        "date": "2026-12-04",
+        "headline": "Bitcoin hits two-year low amid record leveraged liquidations",
+        "what_happened": "Bitcoin fell from about $59,600 to a two-year low near $40,800 between December 3-5, roughly 68% below its October 2025 peak, as CoinGlass recorded $3.67 billion in liquidations on December 4 alone, the fifth-largest single day in its history and overwhelmingly long positions. Standard Chartered's digital-assets research head slashed the bank's bitcoin price targets the same week as the sell-off deepened.",
         "assessment": "negative",
         "severity": "alert",
         "confidence": "secondary only",
-        "source_url": "https://qz.com/world-liberty-wlfi-crash-dolomite-usd1-pool-113026"
+        "source_url": "https://beforepump.com/blog/bitcoin-crash-december-2026/"
       },
       {
-        "date": "2026-11-30",
-        "headline": "Treasury firms sell crypto to cut debt amid deleveraging",
-        "what_happened": "Treasury firms like BTCS and Bit Digital have sold ether to reduce their secured loans and avoid margin calls as bitcoin heads for its worst month since 2022, with analysts noting the balance-sheet picture (cash, remaining debt, and NAV discount) now determines which firms can absorb further pain.",
-        "assessment": "negative",
-        "severity": "digest",
-        "confidence": "secondary only",
-        "source_url": "https://www.forbes.com/sites/murtuza-merchant/2026/11/30/crypto-borrowers-rush-to-cut-debt-as-trump-backed-pool-runs-dry/"
-      },
-      {
-        "date": "2026-11-27",
-        "headline": "Bitcoin ETFs post record monthly outflows in November",
-        "what_happened": "US spot Bitcoin ETFs recorded a fifth straight weekly outflow ($1.64B) for the week of Nov. 23–27, pushing November's cumulative outflows to roughly $5.78 billion — about 28% above the prior monthly record of $4.51 billion set in June. BlackRock's IBIT accounted for roughly 82% of the week's redemptions, and net assets fell to $71.34 billion from $98.12 billion at the start of the month.",
+        "date": "2026-12-04",
+        "headline": "Bitcoin ETFs post second-largest weekly outflow on record",
+        "what_happened": "US spot Bitcoin ETFs lost about $1.8 billion in the week ended December 4, their second-worst week ever behind only a February 2025 correction, with BlackRock's IBIT accounting for roughly 85% of withdrawals. Spot Ether ETFs lost $364.7 million, their tenth consecutive week of outflows and the longest losing streak since launch.",
         "assessment": "negative",
         "severity": "alert",
         "confidence": "secondary only",
-        "source_url": "https://coinmarketcap.com/academy/article/bitcoin-etf-outflows-five-straight-weeks"
+        "source_url": "https://stockanalysis.com/news/bitcoin-etf-outflows-first-week-december-2026/"
       },
       {
-        "date": "2026-12-01",
-        "headline": "MSCI index exclusions take effect, est. $2.8B forced selling",
-        "what_happened": "MSCI's removal of Strategy, Metaplanet, and uranium holder Yellow Cake from the ACWI IMI index — after applying its new non-operating-company screen for the first time — became effective after the Nov. 30 close. Strategy estimated the change could trigger about $2.8 billion in forced sales by index-tracking funds, with Ethereum treasury firm SharpLink remaining on MSCI's watch list for future reviews.",
-        "assessment": "negative",
-        "severity": "alert",
-        "confidence": "secondary only",
-        "source_url": "https://www.tokenpost.com/news/business/64638"
-      },
-      {
-        "date": "2026-11-25",
-        "headline": "Senate Democrats demand SEC rescind crypto deregulation",
-        "what_happened": "Senators Warren, Van Hollen, and Smith sent two letters to SEC Chair Paul Atkins demanding withdrawal of the proposed Regulation Crypto Assets rule (a tailored, lighter-oversight fundraising regime for crypto offerings) and the Innovation Exemption order easing registration for tokenized-securities trading venues. The letters argue both measures let crypto firms evade securities laws and weaken state jurisdiction, adding to oversight risk facing the SEC's deregulatory crypto agenda once Democrats take control of Congress in January.",
-        "assessment": "negative",
+        "date": "2026-12-07",
+        "headline": "SEC crypto custody rule comment period formally closes",
+        "what_happened": "The SEC's proposed Adviser and Regulated Fund Custody Rules, including the first dedicated crypto custody framework allowing conditional self-custody and state trust companies as qualified custodians, closed for public comment on December 7, 2026 under File No. S7-2026-35. The proposal remains unfinalized, with no transition period specified and the Commission now reviewing comments before any final rule.",
+        "assessment": "neutral",
         "severity": "digest",
         "confidence": "primary source",
-        "source_url": "https://www.banking.senate.gov/newsroom/minority/warren-van-hollen-and-colleagues-call-on-sec-to-rescind-efforts-to-create-special-treatment-for-crypto-assets-and-tokenized-securities"
+        "source_url": "https://www.oneclickpolitics.com/regulations/18725-adviser-and-regulated-fund-custody-rules-crypto-custody-rule"
+      },
+      {
+        "date": "2026-12-04",
+        "headline": "Bitcoin treasury firms diverge between buying and selling",
+        "what_happened": "Amid the crash, bitcoin treasury companies split sharply in strategy: some continued dollar-cost-averaging accumulation while others moved to reduce holdings, including a major Japanese treasury firm opening its policy to sell up to 15% of its bitcoin and scrapping its year-end accumulation target. Market commentary framed this as evidence that the broader treasury-company cohort is moving from uniform accumulation to a more defensive, bifurcated posture.",
+        "assessment": "negative",
+        "severity": "digest",
+        "confidence": "secondary only",
+        "source_url": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139"
       }
     ],
-    "generated_at": "2026-11-30T20:21:04.603477+00:00"
+    "generated_at": "2026-12-07T20:53:30.313696+00:00"
   },
   "failures": []
 }

@@ -114,6 +114,9 @@
     }
 
     .content .topbar {
+      /* The nav strip is already pinned on small screens; let the page header scroll away. */
+      position: static !important;
+      backdrop-filter: none;
       background:
         linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(239, 247, 242, 0.92)) !important;
       border-bottom-color: rgba(31, 111, 86, 0.14) !important;

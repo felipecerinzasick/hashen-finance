@@ -41,6 +41,7 @@ urlpatterns = [
     path('api/bitcoin-price/', views.bitcoin_price, name='bitcoin_price'),
     path('api/stock-portfolio/', views.stock_portfolio, name='stock_portfolio'),
     path('api/treasury-stock/<slug:slug>/', views.treasury_stock_data, name='treasury_stock_data'),
+    path('api/drawdown/<slug:slug>/', views.drawdown_data, name='drawdown_data'),
     path('api/mstr-btc/', views.mstr_btc, name='mstr_btc'),
     path('api/ibkr-portfolio/', views.ibkr_portfolio, name='ibkr_portfolio'),
     path('resources/', views.resources_view, name='resources'),

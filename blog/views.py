@@ -23,6 +23,7 @@ from newsletter.models import Newsletter
 from django.shortcuts import render, redirect, get_object_or_404
 from django.http import Http404, HttpResponse, JsonResponse
 from django.conf import settings
+from django.core.cache import cache
 from blog.monitoring_reports import load_monitoring_report as load_monitoring_report_from
 from django.contrib.auth.models import User
 from django.contrib.auth.mixins import LoginRequiredMixin, UserPassesTestMixin
@@ -2875,6 +2876,155 @@ def treasury_stock_data(request, slug):
             'error': 'Could not build treasury stock chart data',
             'detail': str(exc),
             'points': [],
+        }, status=503)
+
+
+DRAWDOWN_HISTORY_START = '2014-09-01'
+DRAWDOWN_CACHE_SECONDS = 60 * 30
+DRAWDOWN_ASSETS = {
+    'bitcoin': {
+        'name': 'Bitcoin',
+        'ticker': 'BTC',
+        'symbol': 'BTC-USD',
+        'start': DRAWDOWN_HISTORY_START,
+    },
+    'mstr': {
+        'name': 'Strategy',
+        'ticker': 'MSTR',
+        'symbol': 'MSTR',
+        'start': '2020-08-01',
+        'benchmark_symbol': 'BTC-USD',
+        'benchmark_name': 'Bitcoin',
+        'benchmark_ticker': 'BTC',
+    },
+}
+
+
+def drawdown_asset_config(slug):
+    if slug in DRAWDOWN_ASSETS:
+        return DRAWDOWN_ASSETS[slug]
+    stock = TREASURY_STOCKS.get(slug)
+    if not stock:
+        return None
+    return {
+        'name': stock['name'],
+        'ticker': stock['ticker'],
+        'symbol': stock['symbol'],
+        'start': stock.get('start', '2024-01-01'),
+        'benchmark_symbol': stock['benchmark_symbol'],
+        'benchmark_name': stock['benchmark_name'],
+        'benchmark_ticker': stock['benchmark_unit'],
+    }
+
+
+def build_drawdown_series(points, display_start=None):
+    """Drawdown from the running all-time-high close.
+
+    The running high is taken over every point supplied, so pass more history
+    than `display_start` when the peak may predate the charted window.
+    """
+    ath = None
+    ath_date = None
+    rows = []
+    for point in points:
+        close = point['close']
+        if close is None or close <= 0:
+            continue
+        if ath is None or close >= ath:
+            ath = close
+            ath_date = point['date']
+        rows.append({
+            'date': point['date'],
+            'close': close,
+            'ath': ath,
+            'ath_date': ath_date,
+            'drawdown': (close / ath - 1) * 100,
+        })
+    if display_start:
+        rows = [row for row in rows if row['date'] >= display_start]
+    if not rows:
+        raise ValueError('No price history available for drawdown')
+
+    latest = rows[-1]
+    deepest = min(rows, key=lambda row: row['drawdown'])
+    return {
+        'dates': [row['date'].strftime('%Y-%m-%d') for row in rows],
+        'closes': [round(row['close'], 4) for row in rows],
+        'drawdowns': [round(row['drawdown'], 2) for row in rows],
+        'summary': {
+            'date': latest['date'].strftime('%Y-%m-%d'),
+            'close': round(latest['close'], 4),
+            'drawdown': round(latest['drawdown'], 2),
+            'ath': round(latest['ath'], 4),
+            'ath_date': latest['ath_date'].strftime('%Y-%m-%d'),
+            'days_since_ath': (latest['date'] - latest['ath_date']).days,
+            'max_drawdown': round(deepest['drawdown'], 2),
+            'max_drawdown_date': deepest['date'].strftime('%Y-%m-%d'),
+        },
+    }
+
+
+def _yahoo_series_currency(symbol):
+    if symbol.endswith('.F'):
+        return 'EUR'
+    if symbol.endswith('.T'):
+        return 'JPY'
+    return 'USD'
+
+
+@require_dashboard_auth
+def drawdown_data(request, slug):
+    config = drawdown_asset_config(slug)
+    if not config:
+        return JsonResponse({'status': 'not_found', 'error': 'Unknown drawdown asset'}, status=404)
+
+    cache_key = 'drawdown:%s' % slug
+    cached = cache.get(cache_key)
+    if cached:
+        return JsonResponse(cached)
+
+    try:
+        display_start = datetime.strptime(config['start'], '%Y-%m-%d').date()
+        asset = build_drawdown_series(_fetch_yahoo_daily_series(config['symbol'], config['start']))
+        asset.update({
+            'name': config['name'],
+            'ticker': config['ticker'],
+            'symbol': config['symbol'],
+            'currency': _yahoo_series_currency(config['symbol']),
+        })
+        payload = {
+            'status': 'ok',
+            'source': 'Yahoo Finance',
+            'basis': 'Daily adjusted close versus the running all-time-high close',
+            'start': config['start'],
+            'asset': asset,
+            'benchmark': None,
+        }
+        if config.get('benchmark_symbol'):
+            try:
+                # Benchmark peak is measured over its full history, then trimmed to the stock's window.
+                benchmark = build_drawdown_series(
+                    _fetch_yahoo_daily_series(config['benchmark_symbol'], DRAWDOWN_HISTORY_START),
+                    display_start=display_start,
+                )
+                benchmark.update({
+                    'name': config['benchmark_name'],
+                    'ticker': config['benchmark_ticker'],
+                    'symbol': config['benchmark_symbol'],
+                    'currency': 'USD',
+                })
+                payload['benchmark'] = benchmark
+            except (HTTPError, URLError, TimeoutError, KeyError, IndexError, ValueError, json.JSONDecodeError):
+                payload['benchmark'] = None
+        if payload['benchmark'] or not config.get('benchmark_symbol'):
+            cache.set(cache_key, payload, DRAWDOWN_CACHE_SECONDS)
+        return JsonResponse(payload)
+    except (HTTPError, URLError, TimeoutError, KeyError, IndexError, ValueError, json.JSONDecodeError) as exc:
+        return JsonResponse({
+            'status': 'unavailable',
+            'source': 'Yahoo Finance',
+            'error': 'Could not build drawdown data',
+            'detail': str(exc),
         }, status=503)
 
 

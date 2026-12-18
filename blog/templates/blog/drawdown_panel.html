@@ -1,0 +1,395 @@
+{# Drawdown-from-ATH panel. Include with: drawdown_slug, drawdown_name, and optionally drawdown_benchmark. #}
+<style>
+  .drawdown-panel .dd-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+
+  .drawdown-panel .dd-stat {
+    border: 1px solid var(--line, #d9e1dc);
+    border-radius: 8px;
+    background: #fff;
+    padding: 12px;
+    min-width: 0;
+  }
+
+  .drawdown-panel .dd-stat span {
+    display: block;
+    color: var(--muted, #65746f);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+
+  .drawdown-panel .dd-stat strong {
+    display: block;
+    margin-top: 4px;
+    font-size: 20px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+  }
+
+  .drawdown-panel .dd-stat small {
+    display: block;
+    margin-top: 2px;
+    color: var(--muted, #65746f);
+    font-size: 12px;
+  }
+
+  .drawdown-panel .dd-card {
+    position: relative;
+    border: 1px solid var(--line, #d9e1dc);
+    border-radius: 8px;
+    background: #fff;
+    padding: 12px;
+  }
+
+  .drawdown-panel .dd-topline {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+
+  .drawdown-panel .dd-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    color: var(--muted, #65746f);
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .drawdown-panel .dd-legend i {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    margin-right: 6px;
+    border-radius: 2px;
+  }
+
+  .drawdown-panel .dd-ranges {
+    display: flex;
+    gap: 6px;
+  }
+
+  .drawdown-panel .dd-ranges button {
+    border: 1px solid var(--line, #d9e1dc);
+    border-radius: 999px;
+    background: #fff;
+    color: var(--muted, #65746f);
+    padding: 3px 11px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .drawdown-panel .dd-ranges button.active {
+    background: var(--ink, #1d2f2a);
+    border-color: var(--ink, #1d2f2a);
+    color: #fff;
+  }
+
+  .drawdown-panel .dd-chart svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+    touch-action: pan-y;
+  }
+
+  .drawdown-panel .dd-tip {
+    position: absolute;
+    z-index: 5;
+    display: none;
+    pointer-events: none;
+    max-width: 230px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: #10231f;
+    color: #fff;
+    font-size: 12px;
+    line-height: 1.45;
+    white-space: pre-line;
+    box-shadow: 0 10px 24px rgba(15, 38, 56, 0.25);
+  }
+
+  .drawdown-panel .dd-meta {
+    margin-top: 8px;
+    color: var(--muted, #65746f);
+    font-size: 12px;
+  }
+
+  @media (max-width: 900px) {
+    .drawdown-panel .dd-stats {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .drawdown-panel .dd-stat strong {
+      font-size: 17px;
+    }
+  }
+</style>
+<section class="panel drawdown-panel" id="drawdownPanel">
+  <div class="panel-header">
+    <div>
+      <h2>{{ drawdown_name }} Drawdown From ATH</h2>
+      <p>How far the daily close sits below its running all-time high{% if drawdown_benchmark %}, against {{ drawdown_benchmark }}{% endif %}. 0% means a new high.</p>
+    </div>
+    <span id="ddStatus" class="pill">Loading</span>
+  </div>
+  <div class="dd-stats">
+    <div class="dd-stat"><span>Current drawdown</span><strong id="ddCurrent">Loading</strong><small id="ddCurrentMeta">&nbsp;</small></div>
+    <div class="dd-stat"><span>All-time high</span><strong id="ddAth">Loading</strong><small id="ddAthMeta">&nbsp;</small></div>
+    <div class="dd-stat"><span>Deepest drawdown</span><strong id="ddMax">Loading</strong><small id="ddMaxMeta">&nbsp;</small></div>
+    <div class="dd-stat"><span id="ddFourthLabel">Back to ATH</span><strong id="ddFourth">Loading</strong><small id="ddFourthMeta">&nbsp;</small></div>
+  </div>
+  <div class="dd-card">
+    <div class="dd-topline">
+      <div class="dd-legend" id="ddLegend"></div>
+      <div class="dd-ranges" id="ddRanges" role="group" aria-label="Chart range">
+        <button type="button" data-range="1">1Y</button>
+        <button type="button" data-range="2">2Y</button>
+        <button type="button" data-range="5">5Y</button>
+        <button type="button" data-range="0" class="active">All</button>
+      </div>
+    </div>
+    <div class="dd-chart" id="ddChart"><div class="dd-meta">Loading drawdown history.</div></div>
+    <div class="dd-tip" id="ddTip" role="status" aria-live="polite"></div>
+  </div>
+  <div class="dd-meta" id="ddNote"></div>
+</section>
+<script>
+  (function () {
+    const URL = '{% url "drawdown_data" drawdown_slug %}';
+    const ASSET_COLOR = '#c8576a';
+    const BENCH_COLOR = '#b68a35';
+    const PAD_L = 14, PAD_R = 52, PAD_T = 12, PAD_B = 28;
+    let W = 960, H = 420;
+    const dd = { asset: null, benchmark: null, rangeYears: 0, view: null };
+    const el = (id) => document.getElementById(id);
+    const text = (id, value) => { el(id).textContent = value; };
+
+    function pct(value) {
+      return Number.isFinite(value) ? `${value.toFixed(1)}%` : 'Unavailable';
+    }
+
+    function price(value, currency) {
+      if (!Number.isFinite(value)) {
+        return 'Unavailable';
+      }
+      const digits = value >= 1000 ? 0 : 2;
+      return `${currency || 'USD'} ${value.toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits })}`;
+    }
+
+    function dateLabel(iso) {
+      const parsed = new Date(`${iso}T00:00:00Z`);
+      return parsed.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC' });
+    }
+
+    function toSeries(raw) {
+      if (!raw) {
+        return null;
+      }
+      return Object.assign({}, raw, { times: raw.dates.map((iso) => Date.parse(`${iso}T00:00:00Z`)) });
+    }
+
+    function indexAtOrBefore(times, time) {
+      let low = 0, high = times.length - 1, found = -1;
+      while (low <= high) {
+        const mid = (low + high) >> 1;
+        if (times[mid] <= time) { found = mid; low = mid + 1; } else { high = mid - 1; }
+      }
+      return found;
+    }
+
+    function renderStats() {
+      const a = dd.asset, s = a.summary, b = dd.benchmark;
+      text('ddCurrent', pct(s.drawdown));
+      text('ddCurrentMeta', `${price(s.close, a.currency)} on ${dateLabel(s.date)}`);
+      text('ddAth', price(s.ath, a.currency));
+      text('ddAthMeta', s.days_since_ath ? `${dateLabel(s.ath_date)} · ${s.days_since_ath.toLocaleString('en-US')} days ago` : `${dateLabel(s.ath_date)} · new high`);
+      text('ddMax', pct(s.max_drawdown));
+      text('ddMaxMeta', dateLabel(s.max_drawdown_date));
+      if (b) {
+        const spread = s.drawdown - b.summary.drawdown;
+        text('ddFourthLabel', `${b.name} drawdown`);
+        text('ddFourth', pct(b.summary.drawdown));
+        text('ddFourthMeta', `${a.ticker} is ${Math.abs(spread).toFixed(1)} pts ${spread < 0 ? 'deeper' : 'shallower'}`);
+      } else {
+        const gain = s.close > 0 ? (s.ath / s.close - 1) * 100 : NaN;
+        text('ddFourthLabel', 'Gain needed to ATH');
+        text('ddFourth', Number.isFinite(gain) ? `+${gain.toFixed(1)}%` : 'Unavailable');
+        text('ddFourthMeta', s.days_since_ath ? `${s.days_since_ath.toLocaleString('en-US')} days below the high` : 'At the high');
+      }
+      el('ddLegend').innerHTML = `<span><i style="background:${ASSET_COLOR}"></i>${a.ticker} drawdown</span>` +
+        (b ? `<span><i style="background:${BENCH_COLOR}"></i>${b.ticker} drawdown</span>` : '');
+      text('ddNote', `Daily adjusted closes from Yahoo Finance since ${dateLabel(a.dates[0])}, so intraday highs and lows are not counted.` +
+        (b ? ` ${b.name} is measured against its own full-history high.` : ''));
+    }
+
+    function renderChart() {
+      const a = dd.asset, b = dd.benchmark;
+      // Draw at the container's real pixel size so labels stay legible on phones.
+      W = Math.max(300, Math.round(el('ddChart').clientWidth) || 960);
+      H = W < 600 ? 280 : Math.round(W * 0.44);
+      const last = a.times[a.times.length - 1];
+      let from = a.times[0];
+      if (dd.rangeYears) {
+        from = Math.max(from, last - dd.rangeYears * 365.25 * 86400000);
+      }
+      const start = a.times.findIndex((time) => time >= from);
+      const plotW = W - PAD_L - PAD_R, plotH = H - PAD_T - PAD_B;
+      const span = Math.max(1, last - from);
+      const x = (time) => PAD_L + ((time - from) / span) * plotW;
+      const y = (value) => PAD_T + (Math.min(0, Math.max(-100, value)) / -100) * plotH;
+      dd.view = { from, last, start, x, y, plotW };
+
+      let area = `M${x(a.times[start]).toFixed(1)},${y(0).toFixed(1)}`;
+      for (let i = start; i < a.times.length; i += 1) {
+        area += `L${x(a.times[i]).toFixed(1)},${y(a.drawdowns[i]).toFixed(1)}`;
+      }
+      area += `L${x(last).toFixed(1)},${y(0).toFixed(1)}Z`;
+
+      let benchPath = '';
+      if (b) {
+        let started = false;
+        for (let i = 0; i < b.times.length; i += 1) {
+          if (b.times[i] < from || b.times[i] > last) { continue; }
+          benchPath += `${started ? 'L' : 'M'}${x(b.times[i]).toFixed(1)},${y(b.drawdowns[i]).toFixed(1)}`;
+          started = true;
+        }
+      }
+
+      let grid = '';
+      for (let level = 0; level >= -100; level -= 20) {
+        grid += `<line x1="${PAD_L}" x2="${W - PAD_R}" y1="${y(level).toFixed(1)}" y2="${y(level).toFixed(1)}" stroke="#e6ebe7" stroke-width="1"></line>` +
+          `<text x="${W - PAD_R + 8}" y="${(y(level) + 4).toFixed(1)}" fill="#607285" font-size="11">${level}%</text>`;
+      }
+
+      let ticks = '';
+      const spanYears = span / (365.25 * 86400000);
+      const stepMonths = spanYears > 6 ? 24 : spanYears > 2.5 ? 12 : spanYears > 1.2 ? 6 : 3;
+      const cursor = new Date(from);
+      cursor.setUTCDate(1);
+      cursor.setUTCMonth(Math.ceil((cursor.getUTCMonth() + 1) / stepMonths) * stepMonths);
+      while (cursor.getTime() <= last) {
+        const tx = x(cursor.getTime());
+        if (tx > PAD_L + 20 && tx < W - PAD_R - 20) {
+          const label = stepMonths >= 12 ? String(cursor.getUTCFullYear()) : cursor.toLocaleDateString('en-GB', { month: 'short', year: '2-digit', timeZone: 'UTC' });
+          ticks += `<text x="${tx.toFixed(1)}" y="${H - 8}" text-anchor="middle" fill="#607285" font-size="11">${label}</text>`;
+        }
+        cursor.setUTCMonth(cursor.getUTCMonth() + stepMonths);
+      }
+
+      const current = a.summary.drawdown;
+      const currentY = y(current);
+      const labelY = Math.min(H - PAD_B - 4, Math.max(PAD_T + 12, currentY - 6));
+      el('ddChart').innerHTML = `
+        <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${a.name} drawdown from all-time high, currently ${pct(current)}">
+          ${grid}
+          <path d="${area}" fill="${ASSET_COLOR}" fill-opacity="0.62" stroke="${ASSET_COLOR}" stroke-width="1" stroke-linejoin="round"></path>
+          ${benchPath ? `<path d="${benchPath}" fill="none" stroke="${BENCH_COLOR}" stroke-width="1.8" stroke-linejoin="round"></path>` : ''}
+          <line x1="${PAD_L}" x2="${W - PAD_R}" y1="${currentY.toFixed(1)}" y2="${currentY.toFixed(1)}" stroke="#1d2f2a" stroke-width="1" stroke-dasharray="4 4"></line>
+          <text x="${PAD_L + 4}" y="${labelY.toFixed(1)}" fill="#1d2f2a" font-size="11" font-weight="700">${a.ticker} now ${pct(current)}</text>
+          ${ticks}
+          <line id="ddCursor" x1="0" x2="0" y1="${PAD_T}" y2="${H - PAD_B}" stroke="#1d2f2a" stroke-width="1" visibility="hidden"></line>
+        </svg>`;
+    }
+
+    function showTip(event) {
+      const svg = el('ddChart').querySelector('svg');
+      if (!svg || !dd.view) {
+        return;
+      }
+      const pointer = event.touches ? event.touches[0] : event;
+      const rect = svg.getBoundingClientRect();
+      const svgX = ((pointer.clientX - rect.left) / rect.width) * W;
+      const ratio = Math.min(1, Math.max(0, (svgX - PAD_L) / dd.view.plotW));
+      const time = dd.view.from + ratio * (dd.view.last - dd.view.from);
+      const a = dd.asset, b = dd.benchmark;
+      const index = Math.max(dd.view.start, indexAtOrBefore(a.times, time + 43200000));
+      let lines = `${dateLabel(a.dates[index])}\n${a.ticker} ${pct(a.drawdowns[index])} · ${price(a.closes[index], a.currency)}`;
+      if (b) {
+        const benchIndex = indexAtOrBefore(b.times, a.times[index]);
+        if (benchIndex >= 0) {
+          lines += `\n${b.ticker} ${pct(b.drawdowns[benchIndex])} · ${price(b.closes[benchIndex], b.currency)}`;
+        }
+      }
+      const cursorX = dd.view.x(a.times[index]);
+      const cursor = el('ddCursor');
+      cursor.setAttribute('x1', cursorX);
+      cursor.setAttribute('x2', cursorX);
+      cursor.setAttribute('visibility', 'visible');
+      const tip = el('ddTip');
+      const card = tip.parentElement.getBoundingClientRect();
+      tip.textContent = lines;
+      tip.style.display = 'block';
+      const left = rect.left - card.left + (cursorX / W) * rect.width;
+      const flip = left + tip.offsetWidth + 16 > card.width;
+      tip.style.left = `${Math.max(4, flip ? left - tip.offsetWidth - 10 : left + 10)}px`;
+      tip.style.top = `${rect.top - card.top + 8}px`;
+    }
+
+    function hideTip() {
+      el('ddTip').style.display = 'none';
+      const cursor = el('ddCursor');
+      if (cursor) {
+        cursor.setAttribute('visibility', 'hidden');
+      }
+    }
+
+    async function load() {
+      try {
+        const response = await fetch(URL);
+        const payload = await response.json();
+        if (!response.ok || payload.status !== 'ok') {
+          throw new Error(payload.error || 'Drawdown data unavailable');
+        }
+        dd.asset = toSeries(payload.asset);
+        dd.benchmark = toSeries(payload.benchmark);
+        text('ddStatus', payload.source || 'Loaded');
+        renderStats();
+        renderChart();
+      } catch (error) {
+        text('ddStatus', 'Unavailable');
+        ['ddCurrent', 'ddAth', 'ddMax', 'ddFourth'].forEach((id) => text(id, 'Unavailable'));
+        el('ddChart').innerHTML = '<div class="dd-meta">Drawdown data is unavailable. Check the market data connection and refresh.</div>';
+      }
+    }
+
+    el('ddRanges').addEventListener('click', (event) => {
+      const button = event.target.closest('button[data-range]');
+      if (!button || !dd.asset) {
+        return;
+      }
+      dd.rangeYears = Number(button.dataset.range);
+      el('ddRanges').querySelectorAll('button').forEach((item) => item.classList.toggle('active', item === button));
+      hideTip();
+      renderChart();
+    });
+    const chart = el('ddChart');
+    chart.addEventListener('mousemove', showTip);
+    chart.addEventListener('mouseleave', hideTip);
+    chart.addEventListener('touchstart', showTip, { passive: true });
+    chart.addEventListener('touchmove', showTip, { passive: true });
+
+    let resizeTimer = null;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        if (dd.asset) {
+          hideTip();
+          renderChart();
+        }
+      }, 150);
+    });
+
+    load();
+  })();
+</script>

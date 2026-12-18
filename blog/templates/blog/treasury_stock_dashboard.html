@@ -670,6 +670,8 @@
           </div>
         </section>
 
+        {% include "blog/drawdown_panel.html" with drawdown_slug=slug drawdown_name=stock.name drawdown_benchmark=stock.benchmark_name %}
+
         <section class="panel">
           <div class="panel-header">
             <div>

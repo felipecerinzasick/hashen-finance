@@ -112,3 +112,55 @@ class StockPerformanceTests(TestCase):
         self.assertIsNotNone(performance)
         self.assertEqual(performance['start_date'], date(2026, 8, 13))
         self.assertEqual(performance['pct'], Decimal('25.00'))
+
+
+class DrawdownTests(TestCase):
+    def setUp(self):
+        from django.core.cache import cache
+        cache.clear()
+
+    def test_drawdown_series_tracks_running_high(self):
+        from .views import build_drawdown_series
+        points = [
+            {'date': date(2026, 1, 1), 'close': 100.0},
+            {'date': date(2026, 1, 2), 'close': 200.0},
+            {'date': date(2026, 1, 3), 'close': 50.0},
+            {'date': date(2026, 1, 4), 'close': 100.0},
+        ]
+        series = build_drawdown_series(points)
+        self.assertEqual(series['drawdowns'], [0.0, 0.0, -75.0, -50.0])
+        self.assertEqual(series['summary']['ath'], 200.0)
+        self.assertEqual(series['summary']['ath_date'], '2026-01-02')
+        self.assertEqual(series['summary']['days_since_ath'], 2)
+        self.assertEqual(series['summary']['max_drawdown'], -75.0)
+        self.assertEqual(series['summary']['max_drawdown_date'], '2026-01-03')
+
+    def test_drawdown_series_keeps_high_from_before_display_window(self):
+        from .views import build_drawdown_series
+        points = [
+            {'date': date(2025, 12, 1), 'close': 400.0},
+            {'date': date(2026, 1, 1), 'close': 100.0},
+        ]
+        series = build_drawdown_series(points, display_start=date(2026, 1, 1))
+        self.assertEqual(series['dates'], ['2026-01-01'])
+        self.assertEqual(series['drawdowns'], [-75.0])
+
+    @patch.dict(os.environ, {'HASHEN_DASHBOARD_PASSWORD_HASH': TEST_DASHBOARD_PASSWORD_HASH})
+    @patch('blog.views._fetch_yahoo_daily_series')
+    def test_drawdown_endpoint_returns_asset_and_benchmark(self, fetch_series):
+        fetch_series.side_effect = lambda symbol, start, timeout=8: [
+            {'date': date(2026, 1, 1), 'close': 10.0},
+            {'date': date(2026, 1, 2), 'close': 5.0 if symbol == 'MSTR' else 8.0},
+        ]
+        response = self.client.get('/api/drawdown/mstr/', **auth_header())
+        self.assertEqual(response.status_code, 200)
+        payload = response.json()
+        self.assertEqual(payload['asset']['ticker'], 'MSTR')
+        self.assertEqual(payload['asset']['summary']['drawdown'], -50.0)
+        self.assertEqual(payload['benchmark']['ticker'], 'BTC')
+        self.assertEqual(payload['benchmark']['summary']['drawdown'], -20.0)
+
+        bitcoin = self.client.get('/api/drawdown/bitcoin/', **auth_header()).json()
+        self.assertIsNone(bitcoin['benchmark'])
+        self.assertEqual(self.client.get('/api/drawdown/nope/', **auth_header()).status_code, 404)
+        self.assertEqual(self.client.get('/api/drawdown/mstr/').status_code, 401)
